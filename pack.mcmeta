@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "dummy pack.mcmeta to trigger spyglass",
+    "min_format": [94, 1],
+    "max_format": 94
+  }
+}

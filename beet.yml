@@ -1,0 +1,25 @@
+meta:
+  mecha:
+    readonly: true
+
+data_pack:
+  name: a4-dp-bundle
+  description: Cartocraft Mini Area 4 DP
+  min_format: [94, 1]
+  max_format: 94
+  load:
+    - dependency/mc-codex-data-v1.4.0.zip
+    - dependency/algol-core-data.zip
+    - dependency/algol-fancywoolbox-data.zip
+    - src
+
+resource_pack:
+  name: ccmini-a4-rp
+  description: ":learned:"
+  min_format: 75
+  max_format: 75
+  load: src
+
+pipeline:
+  - beet.contrib.unknown_files
+  - mecha
