@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "eat_infinite_consumable": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": "{'a4/infinite': 1b}"
+          }
+        },
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "gamemode": ["survival", "adventure"]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:player/component_toggle"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "a4:template/clue",
+          "functions": [
+            {
+              "function": "set_name",
+              "target": "item_name",
+              "name": {"translate": "item.a4.clue", "with": ["1"], "color": "#ddffff", "underlined": true}
+            },
+            {
+              "function": "set_lore",
+              "mode": "append",
+              "lore": [
+                {"translate": "text.a4.clue_1.1", "color": "#dddddd", "italic": false},
+                {"translate": "text.a4.clue_1.2", "color": "#dddddd", "italic": false}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

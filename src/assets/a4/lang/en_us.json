@@ -1,0 +1,16 @@
+{
+  "item.a4.silver_apple": "Silver Apple",
+  "item.a4.silver_apple.desc.1": "Can be infinitely eaten",
+  "item.a4.clue": "Clue %s",
+  "text.a4.clue_1.1": "If at least 2 lanterns are lit,",
+  "text.a4.clue_1.2": " then #6 must be one of them.",
+  "text.a4.clue_2.1": "If at least 2 lanterns are unlit,",
+  "text.a4.clue_2.2": " then #1 must be one of them.",
+  "text.a4.clue_3.1": "If at least 3 lanterns are lit,",
+  "text.a4.clue_3.2": " then the lantern to the left of the third lit lantern is unlit.",
+  "text.a4.clue_3.3": "(Counting from left)",
+  "text.a4.clue_4.1": "The number of lit lanterns on the right half",
+  "text.a4.clue_4.2": " is not greater than that on the left half.",
+  "text.a4.clue_5.1": "The states of #1, #3 and #5 are not all the same.",
+  "text.a4.clue_6.1": "The sum of the indices of all lit lanterns is even."
+}

@@ -1,0 +1,18 @@
+dispatch :storage[a4:puzzle] to struct PuzzleData {
+  /// Multipliers: \
+  /// [1]: × 4 \
+  /// [2]: × 1 \
+  /// [3]: ×32 \
+  /// [4]: × 8 \
+  /// [5]: × 2 \
+  /// [6]: ×16
+  /// 
+  /// Solution: 51
+  lanterns?: struct LanternStates {
+    [#[integer(min=1, max=6)] string]: boolean,
+  },
+  /// When present, the puzzle is solved
+  solved?: struct {},
+  /// Damage penalty
+  penalty?: double,
+}

@@ -1,6 +1,8 @@
 meta:
   mecha:
-    readonly: true
+    formatting:
+      cmd_compact: true
+      nbt_compact: true
 
 data_pack:
   name: a4-dp-bundle
@@ -20,6 +22,10 @@ resource_pack:
   max_format: 75
   load: src
 
+require:
+  - unknown_files
+  - mecha.contrib.bake_macros
+
 pipeline:
-  - beet.contrib.unknown_files
   - mecha
+  - beet.contrib.minify_json
