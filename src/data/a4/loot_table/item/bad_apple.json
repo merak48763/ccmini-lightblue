@@ -1,0 +1,70 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "recovery_compass",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.bad_apple"},
+                "lore": [
+                  {"translate": "item.a4.bad_apple.lore.1", "color": "#d0d0d0", "italic": true},
+                  "",
+                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false},
+                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.strength"}, "00:03"], "color": "blue", "italic": false}
+                ],
+                "item_model": "a4:bad_apple",
+                "rarity": "common",
+                "custom_data": "{'a4/infinite': 1b, static_description: [{id: 'minecraft:effect/strength', context_number: 0}]}",
+                "consumable": {
+                  "on_consume_effects": [
+                    {
+                      "type": "apply_effects",
+                      "effects": [
+                        {"id": "strength", "duration": 60}
+                      ]
+                    }
+                  ]
+                },
+                "food": {"nutrition": 0, "saturation": 0, "can_always_eat": true},
+                "attribute_modifiers": [
+                  {
+                    "type": "entity_interaction_range",
+                    "id": "a4:bad_apple/mainhand",
+                    "amount": 0.5,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "display": {"type": "hidden"}
+                  },
+                  {
+                    "type": "entity_interaction_range",
+                    "id": "a4:bad_apple/offhand",
+                    "amount": 0.5,
+                    "operation": "add_value",
+                    "slot": "offhand",
+                    "display": {"type": "hidden"}
+                  },
+                  {
+                    "type": "luck",
+                    "id": "a4:dummy",
+                    "amount": 0,
+                    "operation": "add_value",
+                    "slot": "hand",
+                    "display": {
+                      "type": "override",
+                      "value": {"translate": "attribute.modifier.plus.0", "with": ["0.5", {"translate": "attribute.name.entity_interaction_range"}], "color": "blue"}
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

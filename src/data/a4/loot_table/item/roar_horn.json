@@ -1,0 +1,42 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "goat_horn",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.roar_horn"},
+                "lore": [
+                  {"translate": "item.a4.roar_horn.lore.1", "color": "#d0d0d0", "italic": false},
+                  {"translate": "item.a4.roar_horn.lore.2", "color": "#d0d0d0", "italic": false},
+                  "",
+                  {"translate": "item.a4.roar_horn.desc.1", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.roar_horn.desc.2", "with": [{"translate": "potion.withDuration", "with": [{"translate": "potion.withAmplifier", "with": [{"translate": "effect.minecraft.wither"}, {"translate": "potion.potency.2"}]}, "00:07"], "color": "#ff9999"}], "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"translate": "item.a4.roar_horn.desc.3", "color": "#f0f0f0"}
+                  ]
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["instrument"]
+                },
+                "custom_data": "{'a4/item_id': 'roar_horn', static_description: [{id: 'minecraft:effect/wither', context_number: 2}]}",
+                "instrument": "a4:yjsnpi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

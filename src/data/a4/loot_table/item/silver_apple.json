@@ -12,18 +12,23 @@
               "components": {
                 "item_name": {"translate": "item.a4.silver_apple"},
                 "lore": [
-                  {"translate": "item.a4.silver_apple.desc.1", "color": "gray", "italic": false}
+                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false},
+                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.resistance"}, "00:09"], "color": "blue", "italic": false}
                 ],
                 "item_model": "a4:silver_apple",
                 "rarity": "common",
                 "custom_data": "{'a4/infinite': 1b, static_description: [{id: 'minecraft:effect/resistance', context_number: 0}]}",
-                "consumable": {},
-                "food": {"nutrition": 0, "saturation": 0, "can_always_eat": true},
-                "potion_contents": {
-                  "custom_effects": [
-                    {"id": "resistance", "duration": 180}
+                "consumable": {
+                  "on_consume_effects": [
+                    {
+                      "type": "apply_effects",
+                      "effects": [
+                        {"id": "resistance", "duration": 180}
+                      ]
+                    }
                   ]
                 },
+                "food": {"nutrition": 0, "saturation": 0, "can_always_eat": true},
                 "attribute_modifiers": [
                   {
                     "type": "armor",

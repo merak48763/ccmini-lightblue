@@ -1,4 +1,5 @@
 scoreboard objectives add a4.v dummy
+scoreboard objectives add a4.roar_horn_time dummy
 
 # init data
 execute unless data storage a4:puzzle lanterns \

@@ -1,0 +1,8 @@
+{
+  "item.roar_horn.sound": {
+    "sounds": [
+      "a4:yjsnpi"
+    ],
+    "subtitle": "subtitles.item.goat_horn.play"
+  }
+}

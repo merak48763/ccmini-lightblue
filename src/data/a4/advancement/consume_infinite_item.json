@@ -18,6 +18,6 @@
     }
   },
   "rewards": {
-    "function": "a4:player/component_toggle"
+    "function": "a4:item/component_toggle"
   }
 }

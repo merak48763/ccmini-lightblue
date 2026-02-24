@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "toot_horn": {
+      "trigger": "using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {"a4/item_id": "roar_horn"}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/roar_horn/use"
+  }
+}

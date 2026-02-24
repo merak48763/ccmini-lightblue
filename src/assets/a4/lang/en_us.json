@@ -1,7 +1,19 @@
 {
   "item.a4.silver_apple": "Silver Apple",
-  "item.a4.silver_apple.desc.1": "Can be infinitely eaten",
+  "item.a4.bad_apple": "Monochrome Apple",
+  "item.a4.bad_apple.lore.1": "Whenever there is something that can display black and white…",
+  "item.minecraft.splash_potion.effect.a4.notch_apple": "Splash Enchanted Golden Apple Juice",
+  "item.a4.splash_notch_apple.lore.1": "Be careful not to splash it on mobs",
+  "item.minecraft.lingering_potion.effect.a4.notch_apple": "Splash Enchanted Golden Apple Juice",
+  "item.a4.lingering_notch_apple.lore.1": "“Domain Expansion”",
+  "item.a4.roar_horn": "Horn of Chaos",
+  "item.a4.roar_horn.lore.1": "That familiar horn",
+  "item.a4.roar_horn.lore.2": "Max volume recommended",
+  "item.a4.roar_horn.desc.1": "When Used:",
+  "item.a4.roar_horn.desc.2": "Applies %s to all nearby creatures",
+  "item.a4.roar_horn.desc.3": "(Including self)",
   "item.a4.clue": "Clue %s",
+  "item.a4.wool.desc.1": "Objective #4",
   "text.a4.clue_1.1": "If at least 2 lanterns are lit,",
   "text.a4.clue_1.2": " then #6 must be one of them.",
   "text.a4.clue_2.1": "If at least 2 lanterns are unlit,",
@@ -12,5 +24,7 @@
   "text.a4.clue_4.1": "The number of lit lanterns on the right half",
   "text.a4.clue_4.2": " is not greater than that on the left half.",
   "text.a4.clue_5.1": "The states of #1, #3 and #5 are not all the same.",
-  "text.a4.clue_6.1": "The sum of the indices of all lit lanterns is even."
+  "text.a4.clue_6.1": "The sum of the indices of all lit lanterns is even.",
+  "text.a4.infinite_food": "Can be infinitely eaten",
+  "text.a4.stack_size": "Can be stacked up to %s"
 }
