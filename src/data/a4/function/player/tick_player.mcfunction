@@ -1,0 +1,7 @@
+# handle dialog input
+execute if score @s a4.active_dialog matches 1.. \
+  run function a4:dialog/handle_input
+execute if score @s a4.active_dialog matches 1.. \
+  run scoreboard players enable @s a4.input
+execute if score @s a4.active_dialog matches 1.. \
+  run scoreboard players enable @s a4.form_input

@@ -16,3 +16,51 @@ dispatch :storage[a4:puzzle] to struct PuzzleData {
   /// Damage penalty
   penalty?: double,
 }
+
+dispatch :storage[a4:dialog] to struct {
+  dialogs?: struct DialogMap {
+    [#[integer(min=1)] string]: DialogData,
+  },
+}
+
+struct DialogData {
+  /// Command to show the dialog. \
+  /// `@s` is the player to see the dialog.
+  show: #[command] string,
+  /// Commands to run when triggering inputs in the dialog. \
+  /// `@s` is the player seeing the dialog. \
+  /// `-1` is hardcoded to be "close dialog".
+  inputs?: DialogInputHandler,
+  /// Command to run when numeric input is triggered. \
+  /// `@s` is the player seeing the dialog.
+  form_input?: #[command] string,
+}
+
+struct DialogInputHandler {
+  [#[integer(min=1)] string]: #[command] string,
+}
+
+dispatch :storage[a4:op] to struct {
+  /// Command to run
+  run?: #[command] string,
+  /// Macro parameters specific to single function
+  macro?: struct {
+    [#[dispatcher_key="a4:macro"] string]: a4:macro[[%key]],
+  },
+}
+
+dispatch a4:macro[%unknown] to struct {}
+dispatch a4:macro["dialog/handle_input/load_command"] to struct {
+  /// Dialog ID
+  id?: int @ 1..,
+  /// Trigger input value
+  input?: int @ 1..,
+}
+dispatch a4:macro["dialog/handle_form_input/load_command"] to struct {
+  /// Dialog ID
+  id?: int @ 1..,
+}
+dispatch a4:macro["item/health_modifier/set_health/apply_modifier"] to struct {
+  /// Attribute modifier amount
+  amount?: double @ 0..1,
+}

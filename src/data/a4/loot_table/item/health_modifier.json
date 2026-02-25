@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "recovery_compass",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.health_modifier"},
+                "lore": [
+                  {"translate": "item.a4.health_modifier.desc.1", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.health_modifier.desc.2", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.health_modifier.desc.3", "color": "#f0f0f0"}
+                  ]
+                ],
+                "item_model": "apple",
+                "rarity": "rare",
+                "custom_data": "{'a4/item_id': 'health_modifier'}",
+                "consumable": {
+                  "consume_seconds": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

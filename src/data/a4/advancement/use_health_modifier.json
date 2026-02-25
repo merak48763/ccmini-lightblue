@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "consume_item": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {"a4/item_id": "health_modifier"}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/health_modifier/use"
+  }
+}

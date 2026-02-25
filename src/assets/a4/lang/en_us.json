@@ -12,6 +12,10 @@
   "item.a4.roar_horn.desc.1": "When Used:",
   "item.a4.roar_horn.desc.2": "Applies %s to all nearby creatures",
   "item.a4.roar_horn.desc.3": "(Including self)",
+  "item.a4.health_modifier": "Health Modifier",
+  "item.a4.health_modifier.desc.1": "When Used:",
+  "item.a4.health_modifier.desc.2": "Continue using for 1 second to activate",
+  "item.a4.health_modifier.desc.3": "Set health to desired percentage",
   "item.a4.clue": "Clue %s",
   "item.a4.wool.desc.1": "Objective #4",
   "text.a4.clue_1.1": "If at least 2 lanterns are lit,",
@@ -26,5 +30,9 @@
   "text.a4.clue_5.1": "The states of #1, #3 and #5 are not all the same.",
   "text.a4.clue_6.1": "The sum of the indices of all lit lanterns is even.",
   "text.a4.infinite_food": "Can be infinitely eaten",
-  "text.a4.stack_size": "Can be stacked up to %s"
+  "text.a4.stack_size": "Can be stacked up to %s",
+  "text.a4.health_modifier.title": "Modify Health",
+  "text.a4.health_modifier.format": "%2$s%%",
+  "text.a4.health_modifier.cancel_warning": "Cancelling still consumes the item.",
+  "text.a4.health_modifier.result": "Your health is set to %s%%."
 }

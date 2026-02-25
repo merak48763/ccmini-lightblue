@@ -1,5 +1,6 @@
 {
   "values": [
-    "a4:item/roar_horn/reset_timer"
+    "a4:item/roar_horn/reset_time",
+    "a4:dialog/close"
   ]
 }
