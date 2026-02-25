@@ -1,4 +1,7 @@
 meta:
+  copy_files:
+    resource_pack:
+      assets/a4/sounds/music.ogg: resources/朽ちた礼拝堂.ogg
   mecha:
     formatting:
       cmd_compact: true
@@ -23,9 +26,12 @@ resource_pack:
   load: src
 
 require:
+  - beet.contrib.auto_yaml
   - unknown_files
   - mecha.contrib.bake_macros
 
 pipeline:
+  - beet.contrib.copy_files
   - mecha
+  - generate_symbols
   - beet.contrib.minify_json

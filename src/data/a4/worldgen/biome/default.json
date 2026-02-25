@@ -1,7 +1,14 @@
 {
   "attributes": {
     "audio/ambient_sounds": {},
-    "audio/background_music": {},
+    "audio/background_music": {
+      "default": {
+        "sound": {"sound_id": "a4:music"},
+        "min_delay": 0,
+        "max_delay": 0,
+        "replace_current_music": true
+      }
+    },
     "visual/water_fog_color": "#041f33",
     "visual/water_fog_end_distance": {
       "modifier": "multiply",

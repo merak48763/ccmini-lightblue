@@ -4,5 +4,13 @@
       "a4:yjsnpi"
     ],
     "subtitle": "subtitles.item.goat_horn.play"
+  },
+  "music": {
+    "sounds": [
+      {
+        "name": "a4:music",
+        "stream": true
+      }
+    ]
   }
 }

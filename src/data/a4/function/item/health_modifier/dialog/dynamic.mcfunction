@@ -1,6 +1,6 @@
 $dialog show @s { \
   type: "multi_action", \
-  title: "", \
+  title: {translate: "item.a4.health_modifier", color: "aqua"}, \
   pause: false, after_action: "none", \
   body: { \
     type: "plain_message", \
@@ -26,6 +26,6 @@ $dialog show @s { \
   exit_action: { \
     label: {translate: "gui.cancel"}, width: 154, \
     tooltip: {translate: "text.a4.health_modifier.cancel_warning"}, \
-    action: {type: "run_command", "command": "trigger a4.input set -1"} \
+    action: {type: "run_command", command: "trigger a4.input set -1"} \
   } \
 }
