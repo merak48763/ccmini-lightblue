@@ -41,8 +41,6 @@ struct DialogInputHandler {
 }
 
 dispatch :storage[a4:op] to struct {
-  /// Command to run
-  run?: #[command] string,
   /// Macro parameters specific to single function
   macro?: struct {
     [#[dispatcher_key="a4:macro"] string]: a4:macro[[%key]],
@@ -50,17 +48,17 @@ dispatch :storage[a4:op] to struct {
 }
 
 dispatch a4:macro[%unknown] to struct {}
-dispatch a4:macro["dialog/handle_input/load_command"] to struct {
+dispatch a4:macro["eval"] to struct {
+  /// Command to run
+  run?: #[command] string,
+}
+dispatch a4:macro["dialog"] to struct {
   /// Dialog ID
   id?: int @ 1..,
   /// Trigger input value
   input?: int @ 1..,
 }
-dispatch a4:macro["dialog/handle_form_input/load_command"] to struct {
-  /// Dialog ID
-  id?: int @ 1..,
-}
-dispatch a4:macro["item/health_modifier/set_health/apply_modifier"] to struct {
+dispatch a4:macro["attribute"] to struct {
   /// Attribute modifier amount
   amount?: double @ 0..1,
 }

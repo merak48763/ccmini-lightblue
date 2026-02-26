@@ -4,3 +4,12 @@ dispatch mcdoc:custom_data["a4/item_id"] to enum(string) ItemId {
   RoarHorn = "roar_horn",
   HealthModifier = "health_modifier",
 }
+
+dispatch mcdoc:custom_data["a4/copper_miner"] to struct CopperMiner {
+  mode?: enum(string) CopperMinerMode {
+    Pickaxe = "pickaxe",
+    Axe = "axe",
+  },
+  /// Field to perform no-popping trick
+  "_"?: boolean,
+}

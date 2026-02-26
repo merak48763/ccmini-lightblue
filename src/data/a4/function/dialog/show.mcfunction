@@ -7,4 +7,4 @@ $scoreboard players set @s a4.active_dialog $(id)
 scoreboard players enable @s a4.input
 scoreboard players enable @s a4.form_input
 scoreboard players set @s a4.input 0
-scoreboard players set @s a4.form_input -1
+scoreboard players set @s a4.form_input -2147483648

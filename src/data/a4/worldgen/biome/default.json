@@ -16,9 +16,11 @@
     }
   },
   "temperature": 0.5,
-  "downfall": 0.5,
+  "downfall": 0.8,
   "has_precipitation": false,
   "effects": {
+    "grass_color": "#b6db61",
+    "foliage_color": "#b6db61",
     "water_color": "#43d5ee"
   },
   "spawners": {},

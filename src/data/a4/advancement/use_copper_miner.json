@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "consume_item": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {"a4/copper_miner": {}}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/copper_miner/use"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "function": "set_item",
+    "item": "copper_pickaxe"
+  },
+  {
+    "function": "set_custom_data",
+    "tag": "{'a4/copper_miner': {mode: 'pickaxe', _: 0b}}"
+  },
+  {
+    "function": "set_lore",
+    "mode": "replace_section",
+    "offset": 0,
+    "lore": [
+      {"translate": "item.a4.copper_miner.desc.1", "with": [{"translate": "item.a4.copper_miner.mode.pickaxe"}], "color": "gray", "italic": false}
+    ]
+  },
+  {
+    "function": "set_attributes",
+    "modifiers": [
+      {
+        "attribute": "attack_damage",
+        "id": "base_attack_damage",
+        "amount": 2,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "attribute": "attack_speed",
+        "id": "base_attack_speed",
+        "amount": -2.8,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "attribute": "mining_efficiency",
+        "id": "a4:copper_miner",
+        "amount": 2,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ]
+  }
+]

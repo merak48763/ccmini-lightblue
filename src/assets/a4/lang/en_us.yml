@@ -14,7 +14,7 @@ item.a4.roar_horn: Horn of Chaos
 # Reference: The same horn in Cartocraft 2
 item.a4.roar_horn.lore.1: That familiar horn
 item.a4.roar_horn.lore.2: Max volume recommended
-item.a4.roar_horn.desc.1: "When Used:"
+item.a4.roar_horn.desc.1: &when_used "When Used:"
 # %s - Wither III (00:07)
 item.a4.roar_horn.desc.2: Applies %s to all nearby creatures
 item.a4.roar_horn.desc.3: (Including self)
@@ -22,9 +22,19 @@ item.a4.roar_horn.desc.3: (Including self)
 item.a4.health_modifier: Shard of Life's Dominion
 item.a4.health_modifier.lore.1: Apple flavor
 item.a4.health_modifier.lore.2: …Why are there so many apples in this area?
-item.a4.health_modifier.desc.1: "When Used:"
+item.a4.health_modifier.desc.1: *when_used
 item.a4.health_modifier.desc.2: Continue using for 1.6 seconds to activate
 item.a4.health_modifier.desc.3: Set health to desired percentage
+
+item.a4.copper_miner: 2-in-1 Tool
+# %s - mode name
+item.a4.copper_miner.desc.1: "Mode: %s"
+item.a4.copper_miner.desc.2: Unenchantable
+item.a4.copper_miner.desc.3: *when_used
+item.a4.copper_miner.desc.4: Continue using for 0.8 seconds to activate
+item.a4.copper_miner.desc.5: Switch mode
+item.a4.copper_miner.mode.pickaxe: Pickaxe
+item.a4.copper_miner.mode.axe: Axe
 
 # Item name: warden spawn egg
 item.a4.trap_offhand.lore.1: The must-have offhand in CTM maps

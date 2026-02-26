@@ -1,0 +1,53 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "copper_pickaxe",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.copper_miner"},
+                "lore": [
+                  "<MODE>",
+                  {"translate": "item.a4.copper_miner.desc.2", "color": "gray", "italic": false},
+                  "",
+                  {"translate": "item.a4.copper_miner.desc.3", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.copper_miner.desc.4", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.copper_miner.desc.5", "color": "#f0f0f0"}
+                  ]
+                ],
+                "item_model": "a4:copper_miner",
+                "rarity": "common",
+                "unbreakable": {},
+                "consumable": {
+                  "consume_seconds": 0.8
+                },
+                "use_cooldown": {
+                  "seconds": 0.5,
+                  "cooldown_group": "a4:copper_miner"
+                },
+                "!enchantments": {},
+                "!enchantable": {}
+              }
+            },
+            {
+              "function": "reference",
+              "name": "a4:copper_miner/pickaxe_mode"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

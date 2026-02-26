@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "condition",
+    "property": "component",
+    "predicate": "custom_data",
+    "value": "{'a4/copper_miner': {mode: 'axe'}}",
+    "on_true": {
+      "type": "model",
+      "model": "item/copper_axe"
+    },
+    "on_false": {
+      "type": "model",
+      "model": "item/copper_pickaxe"
+    }
+  }
+}
