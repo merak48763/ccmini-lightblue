@@ -1,0 +1,52 @@
+{
+  "description": {"text": "☠ [A-4] mob/gunner", "color": "dark_red"},
+  "supported_items": [],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {"base": 0, "per_level_above_first": 0},
+  "max_cost": {"base": 0, "per_level_above_first": 0},
+  "anvil_cost": 0,
+  "slots": [
+    "hand"
+  ],
+  "effects": {
+    "crossbow_charge_time": {
+      "type": "add",
+      "value": 8.25
+    },
+    "crossbow_charging_sounds": [
+      {
+        "start": {"sound_id": "a4:item.heavy_crossbow.loading_start"},
+        "mid": {"sound_id": "a4:item.heavy_crossbow.loading_middle"},
+        "end": {"sound_id": "a4:item.heavy_crossbow.loading_end"}
+      }
+    ],
+    "damage_protection": [
+      {
+        "effect": {
+          "type": "add",
+          "value": 20
+        },
+        "requirements": {
+          "condition": "damage_source_properties",
+          "predicate": {
+            "tags": [
+              {"id": "is_explosion", "expected": true}
+            ],
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "predicates": {
+                    "enchantments": [
+                      {"enchantments": "a4:zzz/mob/crossbow"}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

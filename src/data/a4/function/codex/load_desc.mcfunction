@@ -1,0 +1,50 @@
+data modify storage codex:archives root."a4:enchantment/fire_bane" set value { \
+  title: {translate: "enchantment.a4.fire_bane", color: "#cc88ff", bold: true}, \
+  button_color: 11141375, \
+  details: [ \
+    {translate: "enchantment.a4.fire_bane.desc.1", color: "gray"}, \
+    {translate: "enchantment.a4.fire_bane.desc.2"} \
+  ], \
+  bullets: ["section_header", "section_last_content"], \
+  context_type: "enchantment", \
+  insertions: [ \
+    { \
+      type: "lookup", values: ["+2.5", "+5", "+7.5", "+10", "+12.5"], \
+      fallback: {translate: "enchantment.a4.fire_bane.generic.1"}, \
+      generic: {translate: "enchantment.a4.fire_bane.generic.1"}, \
+      base_style: {color: "#9999ff"} \
+    } \
+  ] \
+}
+
+data modify storage codex:archives root."a4:enchantment/chaos" set value { \
+  title: {translate: "enchantment.a4.chaos", color: "#cc88ff", bold: true}, \
+  button_color: 11141375, \
+  details: [ \
+    {translate: "enchantment.a4.chaos.desc.1", color: "gray"}, \
+    {translate: "enchantment.a4.chaos.desc.2"}, \
+    {translate: "enchantment.a4.chaos.desc.3"}, \
+    {translate: "enchantment.a4.chaos.desc.4"}, \
+    {translate: "enchantment.a4.chaos.desc.5"}, \
+    {translate: "enchantment.a4.chaos.desc.6"} \
+  ], \
+  bullets: ["section_header", "section_last_content", "indent", "indent", "indent", "indent"], \
+  context_type: "enchantment", \
+  insertions: [ \
+    { \
+      type: "lookup", values: ["00:03", "00:06", "00:09"], \
+      fallback: {translate: "enchantment.a4.chaos.generic.1"}, \
+      generic: {translate: "enchantment.a4.chaos.generic.1"}, \
+      base_style: {color: "#ff99ff"} \
+    }, \
+    {value: {translate: "effect.minecraft.slowness", color: "#ff9999"}}, \
+    {value: {translate: "effect.minecraft.weakness", color: "#ff9999"}}, \
+    {value: {translate: "effect.minecraft.speed", color: "#9999ff"}}, \
+    {value: {translate: "effect.minecraft.strength", color: "#9999ff"}} \
+  ] \
+}
+data modify storage codex:archives root."a4:extra/chaos_effects" set value { \
+  title: {translate: "text.a4.chaos_enchant_extra_desc", color: "#ffff88"}, \
+  details: [], \
+  bullets: [] \
+}

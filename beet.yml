@@ -6,6 +6,17 @@ meta:
     formatting:
       cmd_compact: true
       nbt_compact: true
+  codex:
+    output: a4:codex/
+    enchantments:
+      a4:fire_bane:
+        archive: a4:enchantment/fire_bane
+        supports: minecraft:enchantable/weapon
+      a4:chaos:
+        archive: a4:enchantment/chaos
+        supports: minecraft:enchantable/weapon
+        extra_entries:
+          - '{id: "a4:extra/chaos_effects", related_keywords: [{id: "minecraft:effect/slowness", context_number: 0}, {id: "minecraft:effect/weakness", context_number: 0}, {id: "minecraft:effect/speed", context_number: 0}, {id: "minecraft:effect/strength", context_number: 0}]}'
 
 data_pack:
   name: a4-dp-bundle
@@ -27,11 +38,12 @@ resource_pack:
 
 require:
   - beet.contrib.auto_yaml
-  - unknown_files
+  - beet_script.unknown_files
   - mecha.contrib.bake_macros
 
 pipeline:
   - beet.contrib.copy_files
+  - beet_script.dispatch_codex
   - mecha
-  - generate_symbols
+  - beet_script.generate_symbols
   - beet.contrib.minify_json

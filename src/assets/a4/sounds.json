@@ -5,12 +5,36 @@
     ],
     "subtitle": "subtitles.item.goat_horn.play"
   },
+  "item.heavy_crossbow.loading_start": {
+    "sounds": [
+      {"name": "item/crossbow/loading_start", "volume": 0.7, "pitch": 0.6}
+    ],
+    "subtitle": "subtitles.item.crossbow.charge"
+  },
+  "item.heavy_crossbow.loading_middle": {
+    "sounds": [
+      {"name": "item/crossbow/loading_middle1", "pitch": 0.6},
+      {"name": "item/crossbow/loading_middle1", "pitch": 0.57},
+      {"name": "item/crossbow/loading_middle1", "pitch": 0.72},
+      {"name": "item/crossbow/loading_middle2", "pitch": 0.6},
+      {"name": "item/crossbow/loading_middle2", "pitch": 0.54},
+      {"name": "item/crossbow/loading_middle2", "pitch": 0.63},
+      {"name": "item/crossbow/loading_middle3", "pitch": 0.6},
+      {"name": "item/crossbow/loading_middle3", "pitch": 0.54},
+      {"name": "item/crossbow/loading_middle3", "pitch": 0.63},
+      {"name": "item/crossbow/loading_middle4", "pitch": 0.6}
+    ],
+    "subtitle": "subtitles.item.crossbow.charge"
+  },
+  "item.heavy_crossbow.loading_end": {
+    "sounds": [
+      {"name": "item/crossbow/loading_end", "pitch": 0.6}
+    ],
+    "subtitle": "subtitles.item.crossbow.load"
+  },
   "music": {
     "sounds": [
-      {
-        "name": "a4:music",
-        "stream": true
-      }
+      {"name": "a4:music","stream": true}
     ]
   }
 }

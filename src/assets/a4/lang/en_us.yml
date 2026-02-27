@@ -1,3 +1,6 @@
+%YAML 1.1
+---
+
 item.a4.silver_apple: Silver Apple
 
 item.a4.bad_apple: Monochrome Apple
@@ -45,6 +48,20 @@ item.a4.clue: Clue %s
 # Item name: light blue wool
 item.a4.wool.desc.1: "Objective #4"
 
+enchantment.a4.fire_bane: Scorching
+enchantment.a4.fire_bane.desc.1: "When attacking mobs on fire:"
+enchantment.a4.fire_bane.desc.2: "%1$s Damage dealt"
+enchantment.a4.fire_bane.generic.1: +[2.5 * lvl]
+
+enchantment.a4.chaos: Chaos
+enchantment.a4.chaos.desc.1: "When attacking mobs:"
+enchantment.a4.chaos.desc.2: "Randomly inflicts one of the effects:"
+enchantment.a4.chaos.desc.3: ① %2$s (%1$s)
+enchantment.a4.chaos.desc.4: ② %3$s (%1$s)
+enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
+enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
+enchantment.a4.chaos.generic.1: "[3 * lvl]"
+
 # Spawned by the trap offhand
 entity.a4.offhand_warden: You messed it up LOL
 
@@ -68,6 +85,8 @@ text.a4.health_modifier.title: Modify Health
 text.a4.health_modifier.format: "%2$s%%"
 text.a4.health_modifier.cancel_warning: Cancelling still consumes the item.
 text.a4.health_modifier.result: Your health is set to %s%%.
+
+text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 
 # TODO: translate this
 a4.music: なぐもりず - 朽ちた礼拝堂

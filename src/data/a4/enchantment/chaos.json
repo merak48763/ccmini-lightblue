@@ -1,0 +1,37 @@
+{
+  "description": {"translate": "enchantment.a4.chaos"},
+  "supported_items": "#enchantable/weapon",
+  "primary_items": "#enchantable/melee_weapon",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {"base": 0, "per_level_above_first": 0},
+  "max_cost": {"base": 0, "per_level_above_first": 0},
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "apply_mob_effect",
+          "to_apply": ["speed", "slowness", "strength", "slowness"],
+          "min_amplifier": 0,
+          "max_amplifier": 0,
+          "min_duration": {
+            "type": "linear",
+            "base": 3,
+            "per_level_above_first": 3
+          },
+          "max_duration": {
+            "type": "linear",
+            "base": 3,
+            "per_level_above_first": 3
+          }
+        }
+      }
+    ]
+  }
+}

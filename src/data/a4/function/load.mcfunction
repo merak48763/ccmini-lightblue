@@ -26,5 +26,9 @@ data modify storage a4:dialog dialogs set value { \
   } \
 }
 
+# codex data
+function a4:codex/load_desc
+
 # start low frequency loop
 schedule function a4:puzzle/sync 1t replace
+schedule function a4:player/clear_invalid_item 1t replace
