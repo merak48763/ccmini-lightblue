@@ -1,0 +1,44 @@
+{
+  "criteria": {
+    "hurt": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {"id": "bypasses_enchantments", "expected": false}
+            ],
+            "source_entity": {}
+          }
+        },
+        "player": [
+          {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "offhand": {
+                  "predicates": {
+                    "enchantments": [
+                      {"enchantments": "a4:zzz/item/attack_protector"}
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "a4.prot_hurt_count": {"max": 1}
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/attack_protector/on_triggered"
+  }
+}

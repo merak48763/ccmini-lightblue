@@ -17,6 +17,25 @@ data modify storage codex:archives root."a4:enchantment/fire_bane" set value { \
   ] \
 }
 
+data modify storage codex:archives root."a4:enchantment/slowness_bane" set value { \
+  title: {translate: "enchantment.a4.slowness_bane", color: "#cc88ff", bold: true}, \
+  button_color: 11141375, \
+  details: [ \
+    {translate: "enchantment.a4.slowness_bane.desc.1", color: "gray"}, \
+    {translate: "enchantment.a4.slowness_bane.desc.2"}, \
+    {translate: "enchantment.a4.slowness_bane.desc.3"}, \
+    {translate: "enchantment.a4.slowness_bane.desc.4"} \
+  ], \
+  bullets: ["section_header", "section_content", "section_content", "section_last_content"], \
+  context_type: "none", \
+  insertions: [ \
+    {value: {translate: "effect.minecraft.slowness", color: "#aa6666"}}, \
+    {value: {text: "+10", color: "#9999ff"}}, \
+    {value: {translate: "effect.minecraft.slowness", color: "#ff9999"}}, \
+    {value: {translate: "potion.withAmplifier", with: [{translate: "effect.minecraft.speed"}, {translate: "potion.potency.1"}], color: "#9999ff"}} \
+  ] \
+}
+
 data modify storage codex:archives root."a4:enchantment/chaos" set value { \
   title: {translate: "enchantment.a4.chaos", color: "#cc88ff", bold: true}, \
   button_color: 11141375, \

@@ -7,6 +7,7 @@ scoreboard objectives add a4.form_input trigger
 
 scoreboard objectives add a4.roar_horn_time dummy
 scoreboard objectives add a4.modifying_health dummy
+scoreboard objectives add a4.prot_hurt_count dummy
 
 # init data
 execute unless data storage a4:puzzle lanterns \

@@ -1,6 +1,7 @@
 {
   "values": [
     "a4:item/roar_horn/reset_time",
+    "a4:item/attack_protector/init_score",
     "a4:dialog/close"
   ]
 }

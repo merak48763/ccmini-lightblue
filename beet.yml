@@ -12,6 +12,12 @@ meta:
       a4:fire_bane:
         archive: a4:enchantment/fire_bane
         supports: minecraft:enchantable/weapon
+      a4:slowness_bane:
+        archive: a4:enchantment/slowness_bane
+        supports: minecraft:enchantable/weapon
+        level_dependent: false
+        related_keywords:
+          - '{id: "minecraft:effect/speed", context_number: 1}'
       a4:chaos:
         archive: a4:enchantment/chaos
         supports: minecraft:enchantable/weapon

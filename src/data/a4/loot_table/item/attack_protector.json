@@ -1,0 +1,54 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "recovery_compass",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.attack_protector", "color": "#29dfeb"},
+                "lore": [
+                  "",
+                  {"translate": "item.modifiers.offhand", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.attack_protector.desc.1", "with": [{"text": "+40%", "color": "#9999ff"}], "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.attack_protector.desc.2", "with": [{"text": "+20%", "color": "#9999ff"}], "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.attack_protector.desc.3", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.attack_protector.desc.4", "color": "#f0f0f0"}
+                  ]
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["enchantments"]
+                },
+                "item_model": "music_disc_5",
+                "custom_data": "{static_description: ['codex:keyword/damage_reduction']}",
+                "enchantments": {
+                  "a4:zzz/item/attack_protector": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -39,6 +39,13 @@ item.a4.copper_miner.desc.5: Switch mode
 item.a4.copper_miner.mode.pickaxe: Pickaxe
 item.a4.copper_miner.mode.axe: Axe
 
+item.a4.attack_protector: Magic Disc
+# The description uses built-in "When in Off Hand" text
+item.a4.attack_protector.desc.1: "%s Damage reduction to 1st attack"
+item.a4.attack_protector.desc.2: "%s Damage reduction to 2nd attack"
+item.a4.attack_protector.desc.3: "After killing a mob:"
+item.a4.attack_protector.desc.4: Reset attack counter
+
 # Item name: warden spawn egg
 item.a4.trap_offhand.lore.1: The must-have offhand in CTM maps
 
@@ -52,6 +59,12 @@ enchantment.a4.fire_bane: Scorching
 enchantment.a4.fire_bane.desc.1: "When attacking mobs on fire:"
 enchantment.a4.fire_bane.desc.2: "%1$s Damage dealt"
 enchantment.a4.fire_bane.generic.1: +[2.5 * lvl]
+
+enchantment.a4.slowness_bane: WD-40
+enchantment.a4.slowness_bane.desc.1: "When attakcing mobs with %1$s:"
+enchantment.a4.slowness_bane.desc.2: "%2$s Damage dealt"
+enchantment.a4.slowness_bane.desc.3: Dispels its %3$s
+enchantment.a4.slowness_bane.desc.4: Inflicts %4$s (00:08)
 
 enchantment.a4.chaos: Chaos
 enchantment.a4.chaos.desc.1: "When attacking mobs:"

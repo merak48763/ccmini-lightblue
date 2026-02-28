@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "a4.prot_hurt_count": {"min": 1}
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/attack_protector/reset"
+  }
+}
