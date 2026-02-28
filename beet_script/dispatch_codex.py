@@ -1,17 +1,25 @@
 from beet import Context, Function, configurable
 from hashlib import md5
-from pydantic import BaseModel, StringConstraints
+from pydantic import BaseModel, BeforeValidator, StringConstraints
 from typing import Annotated, Literal, Optional
 
 type Identifier = Annotated[str, StringConstraints(pattern=r"^(?:[a-z0-9._-]+:)?[a-z0-9./_-]+$")]
+"""
+Validates identifier (resource location) format.
+"""
+type CompactList[T] = Annotated[list[T], BeforeValidator(lambda v: v if v is None or isinstance(v, list) else [v])]
+"""
+Accepts `T | list[T]` and wraps the value into `list[T]`.
+"""
+
 type EnchantmentComponent = Literal["enchantments", "stored_enchantments"]
 
 class CatBookEnchantment(BaseModel):
   archive: Identifier
   supports: Optional[Identifier] = None
   level_dependent: bool = True
-  related_keywords: list[str] = []  # SNBT array
-  extra_entries: list[str] = []  # SNBT array
+  related_keywords: CompactList[str] = []  # SNBT array
+  extra_entries: CompactList[str] = []  # SNBT array
 
 class CatBookConfig(BaseModel):
   # function output base path

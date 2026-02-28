@@ -16,13 +16,11 @@ meta:
         archive: a4:enchantment/slowness_bane
         supports: minecraft:enchantable/weapon
         level_dependent: false
-        related_keywords:
-          - '{id: "minecraft:effect/speed", context_number: 1}'
+        related_keywords: '{id: "minecraft:effect/speed", context_number: 1}'
       a4:chaos:
         archive: a4:enchantment/chaos
         supports: minecraft:enchantable/weapon
-        extra_entries:
-          - '{id: "a4:extra/chaos_effects", related_keywords: [{id: "minecraft:effect/slowness", context_number: 0}, {id: "minecraft:effect/weakness", context_number: 0}, {id: "minecraft:effect/speed", context_number: 0}, {id: "minecraft:effect/strength", context_number: 0}]}'
+        extra_entries: '{id: "a4:extra/chaos_effects", related_keywords: [{id: "minecraft:effect/slowness", context_number: 0}, {id: "minecraft:effect/weakness", context_number: 0}, {id: "minecraft:effect/speed", context_number: 0}, {id: "minecraft:effect/strength", context_number: 0}]}'
 
 data_pack:
   name: a4-dp-bundle
