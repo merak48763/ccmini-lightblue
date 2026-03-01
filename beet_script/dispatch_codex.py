@@ -1,6 +1,6 @@
 from beet import Context, Function, configurable
 from hashlib import md5
-from pydantic import BaseModel, BeforeValidator, StringConstraints
+from pydantic import BaseModel, BeforeValidator, AfterValidator, StringConstraints
 from typing import Annotated, Literal, Optional
 
 type Identifier = Annotated[str, StringConstraints(pattern=r"^(?:[a-z0-9._-]+:)?[a-z0-9./_-]+$")]
@@ -11,6 +11,10 @@ type CompactList[T] = Annotated[list[T], BeforeValidator(lambda v: v if v is Non
 """
 Accepts `T | list[T]` and wraps the value into `list[T]`.
 """
+type SNBT = Annotated[str, AfterValidator(lambda v: v if len(v) > 0 and v[0] in ("{", "[", '"', "'") else repr(v))]
+"""
+Wraps unquoted string with quotation marks.
+"""
 
 type EnchantmentComponent = Literal["enchantments", "stored_enchantments"]
 
@@ -18,8 +22,8 @@ class CatBookEnchantment(BaseModel):
   archive: Identifier
   supports: Optional[Identifier] = None
   level_dependent: bool = True
-  related_keywords: CompactList[str] = []  # SNBT array
-  extra_entries: CompactList[str] = []  # SNBT array
+  related_keywords: CompactList[SNBT] = []
+  extra_entries: CompactList[SNBT] = []
 
 class CatBookConfig(BaseModel):
   # function output base path
@@ -27,19 +31,13 @@ class CatBookConfig(BaseModel):
   # enchantment ID -> config
   enchantments: dict[Identifier, CatBookEnchantment] = {}
 
-def to_snbt(value: str):
-  if value[0] in ("{", "[", '"', "'"):
-    return value
-  else:
-    return repr(value)
-
 def dispatched_function_id(component: EnchantmentComponent, ench_id: Identifier, func_id_base: Identifier):
   func_name = md5((component + "|" + ench_id).encode()).hexdigest()[0:7]
   return func_id_base + "generated/" + func_name
 
 def dispatched_function(component: EnchantmentComponent, ench_id: Identifier, config: CatBookEnchantment):
   lines: list[str] = []
-  related: list[str] = [to_snbt(e) for e in config.related_keywords]
+  related: list[SNBT] = [*config.related_keywords]
   if component == "stored_enchantments" and config.supports is not None:
     related.append('"' + config.supports + '"')
 
@@ -62,7 +60,7 @@ def dispatched_function(component: EnchantmentComponent, ench_id: Identifier, co
       )
   # extra entries
   for entry in config.extra_entries:
-    lines.append('data modify storage codex:description_keys values append value {}'.format(to_snbt(entry)))
+    lines.append('data modify storage codex:description_keys values append value {}'.format(entry))
   return lines
 
 def dispatcher_command(component: EnchantmentComponent, ench_id: Identifier, func_id_base: Identifier):
