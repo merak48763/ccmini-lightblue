@@ -12,7 +12,7 @@
               "components": {
                 "item_name": {"translate": "item.a4.attack_protector", "color": "#29dfeb"},
                 "lore": [
-                  "",
+                  {"translate": "item.a4.attack_protector.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
                   {"translate": "item.modifiers.offhand", "color": "gray", "italic": false},
                   [
                     {"text": "", "italic": false},

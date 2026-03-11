@@ -14,7 +14,7 @@
                 "lore": [
                   "<MODE>",
                   {"translate": "item.a4.copper_miner.desc.2", "color": "gray", "italic": false},
-                  "",
+                  {"translate": "item.a4.copper_miner.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
                   {"translate": "item.a4.copper_miner.desc.3", "color": "gray", "italic": false},
                   [
                     {"text": "", "italic": false},
@@ -30,6 +30,7 @@
                 "item_model": "a4:copper_miner",
                 "rarity": "common",
                 "unbreakable": {},
+                "custom_data": "{'a4/infinite': 1b}",
                 "consumable": {
                   "consume_seconds": 0.8
                 },

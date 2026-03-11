@@ -3,6 +3,8 @@ from beet.contrib.unknown_files import unknown_files, UnknownAsset, UnknownData
 from typing import ClassVar
 import logging
 
+from .unihex import UnihexZip
+
 LOGGER = logging.getLogger(__name__)
 
 class PotionTag(TagFile):
@@ -10,7 +12,9 @@ class PotionTag(TagFile):
 
 def typed_unknown_files(ctx: Context):
   ctx.data.extend_namespace.append(PotionTag)
+  ctx.assets.extend_namespace.append(UnihexZip)
 
+# Invoked at "require" stage
 def beet_default(ctx: Context):
   ctx.require(typed_unknown_files)
   ctx.require(unknown_files)

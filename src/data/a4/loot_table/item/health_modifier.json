@@ -14,7 +14,7 @@
                 "lore": [
                   {"translate": "item.a4.health_modifier.lore.1", "color": "#d0d0d0", "italic": false},
                   {"translate": "item.a4.health_modifier.lore.2", "color": "#d0d0d0", "italic": true},
-                  "",
+                  {"translate": "item.a4.health_modifier.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
                   {"translate": "item.a4.health_modifier.desc.1", "color": "gray", "italic": false},
                   [
                     {"text": "", "italic": false},

@@ -5,7 +5,7 @@
   },
   {
     "function": "set_custom_data",
-    "tag": "{'a4/copper_miner': {mode: 'axe', _: 0b}}"
+    "tag": "{'a4/copper_miner': {mode: 'axe'}}"
   },
   {
     "function": "set_lore",

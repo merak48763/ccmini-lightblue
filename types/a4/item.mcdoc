@@ -10,6 +10,4 @@ dispatch mcdoc:custom_data["a4/copper_miner"] to struct CopperMiner {
     Pickaxe = "pickaxe",
     Axe = "axe",
   },
-  /// Field to perform no-popping trick
-  "_"?: boolean,
 }

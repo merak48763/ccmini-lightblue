@@ -13,9 +13,9 @@
                 "item_name": {"translate": "item.a4.bad_apple"},
                 "lore": [
                   {"translate": "item.a4.bad_apple.lore.1", "color": "#d0d0d0", "italic": true},
-                  "",
-                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false},
-                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.strength"}, "00:03"], "color": "blue", "italic": false}
+                  {"translate": "item.a4.bad_apple.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.strength"}, "00:03"], "color": "blue", "italic": false},
+                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false}
                 ],
                 "item_model": "a4:bad_apple",
                 "rarity": "common",

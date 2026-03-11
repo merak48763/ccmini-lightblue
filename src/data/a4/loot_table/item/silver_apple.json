@@ -12,8 +12,8 @@
               "components": {
                 "item_name": {"translate": "item.a4.silver_apple"},
                 "lore": [
-                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false},
-                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.resistance"}, "00:09"], "color": "blue", "italic": false}
+                  {"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.resistance"}, "00:09"], "color": "blue", "italic": false},
+                  {"translate": "text.a4.infinite_food", "color": "gray", "italic": false}
                 ],
                 "item_model": "a4:silver_apple",
                 "rarity": "common",

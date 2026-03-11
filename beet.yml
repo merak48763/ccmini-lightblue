@@ -42,11 +42,12 @@ resource_pack:
 
 require:
   - beet.contrib.auto_yaml
-  - beet_script.unknown_files
+  - beet_script.extend_pack
   - mecha.contrib.bake_macros
 
 pipeline:
   - beet.contrib.copy_files
+  - beet_script.generate_data
   - beet_script.dispatch_codex
   - mecha
   - beet_script.generate_symbols
