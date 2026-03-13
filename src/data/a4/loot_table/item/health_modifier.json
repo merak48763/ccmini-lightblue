@@ -27,8 +27,8 @@
                     {"translate": "item.a4.health_modifier.desc.3", "color": "#f0f0f0"}
                   ]
                 ],
-                "item_model": "apple",
                 "rarity": "rare",
+                "item_model": "apple",
                 "enchantment_glint_override": true,
                 "custom_data": "{'a4/item_id': 'health_modifier'}",
                 "consumable": {}

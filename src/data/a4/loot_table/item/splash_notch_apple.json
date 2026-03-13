@@ -13,10 +13,10 @@
                 "lore": [
                   {"translate": "item.a4.splash_notch_apple.lore.1", "color": "#d0d0d0", "italic": false}
                 ],
-                "rarity": "rare",
                 "tooltip_display": {
                   "hidden_components": ["potion_contents"]
                 },
+                "rarity": "rare",
                 "enchantment_glint_override": true,
                 "potion_contents": {
                   "custom_name": "a4.notch_apple",

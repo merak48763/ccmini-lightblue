@@ -27,9 +27,9 @@
                     {"translate": "item.a4.copper_miner.desc.5", "color": "#f0f0f0"}
                   ]
                 ],
-                "item_model": "a4:copper_miner",
                 "rarity": "common",
                 "unbreakable": {},
+                "item_model": "a4:copper_miner",
                 "custom_data": "{'a4/infinite': 1b}",
                 "consumable": {
                   "consume_seconds": 0.8
