@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "inventory_changed": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "custom_data": "{'a4/item_id': 'aoe_armor'}"
+            }
+          }
+        ],
+        "player": {
+          "equipment": {
+            "head": {
+              "predicates": {
+                "custom_data": "{'a4/item_id': 'aoe_armor'}"
+              }
+            }
+          },
+          "effects": {
+            "absorption": {}
+          }
+        }
+      }
+    },
+    "effects_changed": {
+      "trigger": "effects_changed",
+      "conditions": {
+        "effects": {
+          "absorption": {}
+        },
+        "player": {
+          "equipment": {
+            "head": {
+              "predicates": {
+                "custom_data": "{'a4/item_id': 'aoe_armor'}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["inventory_changed", "effects_changed"]
+  ],
+  "rewards": {
+    "function": "a4:item/aoe_armor/on_triggered"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "copper_chestplate",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.unbreakable_armor"},
+                "lore": [
+                  {"translate": "item.a4.unbreakable_armor.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.modifiers.chest", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.unbreakable_armor.desc.1", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "attribute.modifier.plus.0", "with": ["0.7", {"translate": "attribute.name.armor_toughness", "color": "#f0f0f0"}], "color": "#9999ff"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ▶ ", "font": "a4:indent"},
+                    {"translate": "item.a4.unbreakable_armor.desc.2", "with": ["+2.8"], "color": "#f0f0f0"}
+                  ]
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["trim"]
+                },
+                "unbreakable": {},
+                "trim": {
+                  "pattern": "bolt",
+                  "material": "resin"
+                },
+                "custom_data": "{'a4/item_id': 'unbreakable_armor'}",
+                "enchantments": {
+                  "protection": 2
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

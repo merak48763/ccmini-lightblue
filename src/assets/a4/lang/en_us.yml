@@ -51,12 +51,34 @@ item.a4.copper_miner.mode.axe: Axe
 item.a4.copper_miner.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
 item.a4.translucent_sword: Phantom Sword
-item.a4.translucent_sword.desc.1: Attack deals magic damage
-item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+item.a4.translucent_sword.desc.1: This weapon deals magic damage
+item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
+item.a4.aoe_armor: Sparkles
+# The description uses built-in "When on Head" text
+# %s - Absorption
+item.a4.aoe_armor.desc.1: "When gaining %s:"
+item.a4.aoe_armor.desc.2: Inflicts damage to nearby mobs
+item.a4.aoe_armor.desc.3: Amount = %s
+item.a4.aoe_armor.desc.3.with.1: (Absorption level) * 10
+item.a4.aoe_armor.desc.4: (Capped at 50)
+# %s - Absorption
+item.a4.aoe_armor.desc.5: Dispels own %s
+item.a4.aoe_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
+item.a4.unbreakable_armor: The Unbreakable
+# The description uses built-in "When on Chest" text
+item.a4.unbreakable_armor.desc.1: "For each unbreakable armor piece:"
+# There is an attribute modifier text line between
+# %s - maximum attribute bonus
+item.a4.unbreakable_armor.desc.2: (Stacks up to %s)
+item.a4.unbreakable_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
 item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
+# %s - -40%
 item.a4.attack_protector.desc.1: "%s Damage reduction to 1st attack"
+# %s - -20%
 item.a4.attack_protector.desc.2: "%s Damage reduction to 2nd attack"
 item.a4.attack_protector.desc.3: "After killing a mob:"
 item.a4.attack_protector.desc.4: Reset attack counter
@@ -74,17 +96,27 @@ item.a4.clue: Clue %s
 item.a4.wool.desc.1: "Objective #4"
 
 enchantment.a4.fire_bane: Scorching
+# %1$s - damage bonus
 enchantment.a4.fire_bane.desc.1: "When attacking mobs on fire:"
 enchantment.a4.fire_bane.desc.2: "%1$s Damage dealt"
 enchantment.a4.fire_bane.generic.1: +[2.5 * lvl]
 
 enchantment.a4.slowness_bane: WD-40
+# %1$s - Slowness
+# %2$s - damage bonus
+# %3$s - Slowness
+# %4$s - Speed
 enchantment.a4.slowness_bane.desc.1: "When attakcing mobs with %1$s:"
 enchantment.a4.slowness_bane.desc.2: "%2$s Damage dealt"
 enchantment.a4.slowness_bane.desc.3: Dispels its %3$s
 enchantment.a4.slowness_bane.desc.4: Inflicts %4$s (00:08)
 
 enchantment.a4.chaos: Chaos
+# %1$s - effect duration
+# %2$s - Slowness
+# %3$s - Weakness
+# %4$s - Speed
+# %5$s - Slowness
 enchantment.a4.chaos.desc.1: "When attacking mobs:"
 enchantment.a4.chaos.desc.2: "Randomly inflicts one of the effects:"
 enchantment.a4.chaos.desc.3: ① %2$s (%1$s)
@@ -113,8 +145,10 @@ text.a4.infinite_food: Can be infinitely eaten
 text.a4.stack_size: Can be stacked up to %s
 
 text.a4.health_modifier.title: Modify Health
+# %2$s - number of input slider
 text.a4.health_modifier.format: "%2$s%%"
 text.a4.health_modifier.cancel_warning: Cancelling still consumes the item.
+# %s - new health percentage
 text.a4.health_modifier.result: Your health is set to %s%%.
 
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos

@@ -3,6 +3,8 @@ dispatch mcdoc:custom_data["a4/infinite"] to boolean
 dispatch mcdoc:custom_data["a4/item_id"] to enum(string) ItemId {
   RoarHorn = "roar_horn",
   HealthModifier = "health_modifier",
+  AoeArmor = "aoe_armor",
+  UnbreakableArmor = "unbreakable_armor",
 }
 
 dispatch mcdoc:custom_data["a4/copper_miner"] to struct CopperMiner {

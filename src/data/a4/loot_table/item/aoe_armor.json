@@ -1,0 +1,66 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "chainmail_helmet",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.aoe_armor"},
+                "lore": [
+                  {"translate": "item.a4.aoe_armor.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.modifiers.head", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.aoe_armor.desc.1", "with": [{"translate": "effect.minecraft.absorption", "color": "#9999ff"}], "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.aoe_armor.desc.2", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ▶ ", "font": "a4:indent"},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.aoe_armor.desc.3", "with": [{"translate": "item.a4.aoe_armor.desc.3.with.1", "color": "#ddffff", "underlined": true}], "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ▶ ◆ ", "font": "a4:indent"},
+                    {"translate": "item.a4.aoe_armor.desc.4", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.aoe_armor.desc.5", "with": [{"translate": "effect.minecraft.absorption", "color": "#9999ff"}], "color": "#f0f0f0"}
+                  ]
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["trim"]
+                },
+                "unbreakable": {},
+                "trim": {
+                  "pattern": "spire",
+                  "material": "gold"
+                },
+                "custom_data": "{'a4/item_id': 'aoe_armor'}",
+                "enchantments": {
+                  "protection": 2,
+                  "thorns": 3
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
