@@ -22,13 +22,13 @@
           "max_amplifier": 0,
           "min_duration": {
             "type": "linear",
-            "base": 3,
-            "per_level_above_first": 3
+            "base": 5,
+            "per_level_above_first": 5
           },
           "max_duration": {
             "type": "linear",
-            "base": 3,
-            "per_level_above_first": 3
+            "base": 5,
+            "per_level_above_first": 5
           }
         }
       }

@@ -51,7 +51,7 @@ data modify storage codex:archives root."a4:enchantment/chaos" set value { \
   context_type: "enchantment", \
   insertions: [ \
     { \
-      type: "lookup", values: ["00:03", "00:06", "00:09"], \
+      type: "lookup", values: ["00:05", "00:10", "00:15"], \
       fallback: {translate: "enchantment.a4.chaos.generic.1"}, \
       generic: {translate: "enchantment.a4.chaos.generic.1"}, \
       base_style: {color: "#ff99ff"} \

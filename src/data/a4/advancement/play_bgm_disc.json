@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "play_disc": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "block_state_property",
+            "block": "jukebox"
+          },
+          {
+            "condition": "match_tool",
+            "predicate": {
+              "predicates": {
+                "jukebox_playable": {"song": "a4:bgm"}
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/music_disc/play_bgm_disc"
+  }
+}

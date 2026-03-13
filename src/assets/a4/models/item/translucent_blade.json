@@ -1,0 +1,6 @@
+{
+  "parent": "a4:template/handheld_blade",
+  "textures": {
+    "layer0": "a4:item/translucent_blade"
+  }
+}

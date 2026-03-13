@@ -5,7 +5,7 @@ item.a4.silver_apple: Silver Apple
 
 item.a4.bad_apple: Monochrome Apple
 item.a4.bad_apple.lore.1: Whenever there is something that can display black and white…
-item.a4.bad_apple.hr: .(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)..
+item.a4.bad_apple.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.minecraft.splash_potion.effect.a4.notch_apple: Splash Enchanted Golden Apple Juice
 item.a4.splash_notch_apple.lore.1: Be careful not to splash it on mobs
@@ -16,11 +16,10 @@ item.a4.lingering_notch_apple.lore.1: "“Domain Expansion”"
 
 # About "hr":
 # They are horizontal line decoration on item tooltips
-# '(' is prefix decoration; ')' is suffix decoration
+# '^(' is prefix decoration; ')$' is suffix decoration
 # '-' is general line segment
 # 'U' is line segment for "force unicode" mode ON; 'u' is for the mode OFF
 # '.' is -1px width space to cancel the spacing between characters
-# To make the line look better, '(' is prefixed with a '.' and ')' is suffixed with two '.'
 
 item.a4.roar_horn: Horn of Chaos
 # Reference: The same horn in Cartocraft 2
@@ -30,7 +29,7 @@ item.a4.roar_horn.desc.1: &when_used "When Used:"
 # %s - Wither III (00:07)
 item.a4.roar_horn.desc.2: Applies %s to all nearby creatures
 item.a4.roar_horn.desc.3: (Including self)
-item.a4.roar_horn.hr: .(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)..
+item.a4.roar_horn.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.a4.health_modifier: Shard of Life's Dominion
 item.a4.health_modifier.lore.1: Apple flavor
@@ -38,7 +37,7 @@ item.a4.health_modifier.lore.2: …Why are there so many apples in this area?
 item.a4.health_modifier.desc.1: *when_used
 item.a4.health_modifier.desc.2: Continue using for 1.6 seconds to activate
 item.a4.health_modifier.desc.3: Set health to desired percentage
-item.a4.health_modifier.hr: .(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)..
+item.a4.health_modifier.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.a4.copper_miner: 2-in-1 Tool
 # %s - mode name
@@ -49,15 +48,21 @@ item.a4.copper_miner.desc.4: Continue using for 0.8 seconds to activate
 item.a4.copper_miner.desc.5: Switch mode
 item.a4.copper_miner.mode.pickaxe: Pickaxe
 item.a4.copper_miner.mode.axe: Axe
-item.a4.copper_miner.hr: .(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)..
+item.a4.copper_miner.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
-item.a4.attack_protector: Magic Disc
+item.a4.translucent_sword: Phantom Sword
+item.a4.translucent_sword.desc.1: Attack deals magic damage
+item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
+item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
 item.a4.attack_protector.desc.1: "%s Damage reduction to 1st attack"
 item.a4.attack_protector.desc.2: "%s Damage reduction to 2nd attack"
 item.a4.attack_protector.desc.3: "After killing a mob:"
 item.a4.attack_protector.desc.4: Reset attack counter
-item.a4.attack_protector.hr: .(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)..
+item.a4.attack_protector.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+subtitles.item.a4.attack_protector.trigger: Disc Activates
+subtitles.item.a4.attack_protector.reset: Disc Charged
 
 # Item name: warden spawn egg
 item.a4.trap_offhand.lore.1: The must-have offhand in CTM maps
@@ -86,7 +91,7 @@ enchantment.a4.chaos.desc.3: ① %2$s (%1$s)
 enchantment.a4.chaos.desc.4: ② %3$s (%1$s)
 enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
 enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
-enchantment.a4.chaos.generic.1: "[3 * lvl]"
+enchantment.a4.chaos.generic.1: "[5 * lvl] seconds"
 
 # Spawned by the trap offhand
 entity.a4.offhand_warden: You messed it up LOL
@@ -114,5 +119,13 @@ text.a4.health_modifier.result: Your health is set to %s%%.
 
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 
-# TODO: translate this
-a4.music: なぐもりず - 朽ちた礼拝堂
+# %1$s - music name
+# %2$s - URL
+text.a4.music_disc_info: |-
+  ♪ %s
+  %s
+
+# Note:
+# The music name has no official translation
+# Use the original name ("朽ちた礼拝堂"; Japanese) where possible
+a4.music: nagumorizu - Dilapidated Chapel

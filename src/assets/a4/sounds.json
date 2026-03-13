@@ -5,6 +5,24 @@
     ],
     "subtitle": "subtitles.item.goat_horn.play"
   },
+  "item.attack_protector.trigger.1": {
+    "sounds": [
+      "block/amethyst/step1"
+    ],
+    "subtitle": "subtitles.item.a4.attack_protector.trigger"
+  },
+  "item.attack_protector.trigger.2": {
+    "sounds": [
+      "block/amethyst/step4"
+    ],
+    "subtitle": "subtitles.item.a4.attack_protector.trigger"
+  },
+  "item.attack_protector.reset": {
+    "sounds": [
+      "block/amethyst/resonate1"
+    ],
+    "subtitle": "subtitles.item.a4.attack_protector.reset"
+  },
   "item.heavy_crossbow.loading_start": {
     "sounds": [
       {"name": "item/crossbow/loading_start", "volume": 0.7, "pitch": 0.6}
