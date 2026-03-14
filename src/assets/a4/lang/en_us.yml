@@ -12,7 +12,7 @@ item.a4.splash_notch_apple.lore.1: Be careful not to splash it on mobs
 
 item.minecraft.lingering_potion.effect.a4.notch_apple: Splash Enchanted Golden Apple Juice
 # Reference: JJK
-item.a4.lingering_notch_apple.lore.1: "“Domain Expansion”"
+item.a4.lingering_notch_apple.lore.1: '“Domain Expansion”'
 
 # About "hr":
 # They are horizontal line decoration on item tooltips
@@ -25,7 +25,7 @@ item.a4.roar_horn: Horn of Chaos
 # Reference: The same horn in Cartocraft 2
 item.a4.roar_horn.lore.1: That familiar horn
 item.a4.roar_horn.lore.2: Max volume recommended
-item.a4.roar_horn.desc.1: &when_used "When Used:"
+item.a4.roar_horn.desc.1: &when_used 'When Used:'
 # %s - Wither III (00:07)
 item.a4.roar_horn.desc.2: Applies %s to all nearby creatures
 item.a4.roar_horn.desc.3: (Including self)
@@ -41,7 +41,7 @@ item.a4.health_modifier.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.a4.copper_miner: 2-in-1 Tool
 # %s - mode name
-item.a4.copper_miner.desc.1: "Mode: %s"
+item.a4.copper_miner.desc.1: 'Mode: %s'
 item.a4.copper_miner.desc.2: Unenchantable
 item.a4.copper_miner.desc.3: *when_used
 item.a4.copper_miner.desc.4: Continue using for 0.8 seconds to activate
@@ -57,7 +57,7 @@ item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 item.a4.aoe_armor: Sparkles
 # The description uses built-in "When on Head" text
 # %s - Absorption
-item.a4.aoe_armor.desc.1: "When gaining %s:"
+item.a4.aoe_armor.desc.1: 'When gaining %s:'
 item.a4.aoe_armor.desc.2: Inflicts damage to nearby mobs
 item.a4.aoe_armor.desc.3: Amount = %s
 item.a4.aoe_armor.desc.3.with.1: (Absorption level) * 10
@@ -68,7 +68,7 @@ item.a4.aoe_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
 item.a4.unbreakable_armor: The Unbreakable
 # The description uses built-in "When on Chest" text
-item.a4.unbreakable_armor.desc.1: "For each unbreakable armor piece:"
+item.a4.unbreakable_armor.desc.1: 'For each unbreakable armor piece:'
 # There is an attribute modifier text line between
 # %s - maximum attribute bonus
 item.a4.unbreakable_armor.desc.2: (Stacks up to %s)
@@ -77,28 +77,33 @@ item.a4.unbreakable_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
 # %s - -40%
-item.a4.attack_protector.desc.1: "%s Damage reduction to 1st attack"
+item.a4.attack_protector.desc.1: '%s Damage reduction to 1st attack'
 # %s - -20%
-item.a4.attack_protector.desc.2: "%s Damage reduction to 2nd attack"
-item.a4.attack_protector.desc.3: "After killing a mob:"
+item.a4.attack_protector.desc.2: '%s Damage reduction to 2nd attack'
+item.a4.attack_protector.desc.3: 'After killing a mob:'
 item.a4.attack_protector.desc.4: Reset attack counter
 item.a4.attack_protector.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
-subtitles.item.a4.attack_protector.trigger: Disc Activates
-subtitles.item.a4.attack_protector.reset: Disc Charged
 
 # Item name: warden spawn egg
 item.a4.trap_offhand.lore.1: The must-have offhand in CTM maps
+
+# %s - content description
+item.a4.minecrafthead: Decoration (%s)
+item.a4.minecrafthead.125074: Rubik's Cube
 
 # %s - clue number
 item.a4.clue: Clue %s
 
 # Item name: light blue wool
-item.a4.wool.desc.1: "Objective #4"
+item.a4.wool.desc.1: 'Objective #4'
+item.a4.wool.desc.2: Scintilla Labyrinth
+item.a4.wool.desc.3: Made by Merak
+item.a4.wool.hr: ^(.-.-.-.-.-.-.-.-.u.)$
 
 enchantment.a4.fire_bane: Scorching
 # %1$s - damage bonus
-enchantment.a4.fire_bane.desc.1: "When attacking mobs on fire:"
-enchantment.a4.fire_bane.desc.2: "%1$s Damage dealt"
+enchantment.a4.fire_bane.desc.1: 'When attacking mobs on fire:'
+enchantment.a4.fire_bane.desc.2: '%1$s Damage dealt'
 enchantment.a4.fire_bane.generic.1: +[2.5 * lvl]
 
 enchantment.a4.slowness_bane: WD-40
@@ -106,8 +111,8 @@ enchantment.a4.slowness_bane: WD-40
 # %2$s - damage bonus
 # %3$s - Slowness
 # %4$s - Speed
-enchantment.a4.slowness_bane.desc.1: "When attakcing mobs with %1$s:"
-enchantment.a4.slowness_bane.desc.2: "%2$s Damage dealt"
+enchantment.a4.slowness_bane.desc.1: 'When attakcing mobs with %1$s:'
+enchantment.a4.slowness_bane.desc.2: '%2$s Damage dealt'
 enchantment.a4.slowness_bane.desc.3: Dispels its %3$s
 enchantment.a4.slowness_bane.desc.4: Inflicts %4$s (00:08)
 
@@ -117,39 +122,47 @@ enchantment.a4.chaos: Chaos
 # %3$s - Weakness
 # %4$s - Speed
 # %5$s - Slowness
-enchantment.a4.chaos.desc.1: "When attacking mobs:"
-enchantment.a4.chaos.desc.2: "Randomly inflicts one of the effects:"
+enchantment.a4.chaos.desc.1: 'When attacking mobs:'
+enchantment.a4.chaos.desc.2: 'Randomly inflicts one of the effects:'
 enchantment.a4.chaos.desc.3: ① %2$s (%1$s)
 enchantment.a4.chaos.desc.4: ② %3$s (%1$s)
 enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
 enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
-enchantment.a4.chaos.generic.1: "[5 * lvl] seconds"
+enchantment.a4.chaos.generic.1: '[5 * lvl] seconds'
 
 # Spawned by the trap offhand
 entity.a4.offhand_warden: You messed it up LOL
 
 text.a4.clue_1.1: If at least 2 lanterns are lit,
-text.a4.clue_1.2: " then #6 must be one of them."
+text.a4.clue_1.2: ' then #6 must be one of them.'
 text.a4.clue_2.1: If at least 2 lanterns are unlit,
-text.a4.clue_2.2: " then #1 must be one of them."
+text.a4.clue_2.2: ' then #1 must be one of them.'
 text.a4.clue_3.1: If at least 3 lanterns are lit,
-text.a4.clue_3.2: " then the lantern to the left of the third lit lantern is unlit."
+text.a4.clue_3.2: ' then the lantern to the left of the third lit lantern is unlit.'
 text.a4.clue_3.3: (Counting from left)
 text.a4.clue_4.1: The number of lit lanterns on the right half
-text.a4.clue_4.2: " is not greater than that on the left half."
-text.a4.clue_5.1: "The states of #1 #3 and #5 are not all the same."
+text.a4.clue_4.2: ' is not greater than that on the left half.'
+text.a4.clue_5.1: 'The states of #1 #3 and #5 are not all the same.'
 text.a4.clue_6.1: The sum of the indices of all lit lanterns is even.
 
 text.a4.infinite_food: Can be infinitely eaten
 # %s - max stack size
 text.a4.stack_size: Can be stacked up to %s
+# %s - subtitle text
+text.a4.note_block_sound: 'Sound effect: %s'
+# %s - head ID
+text.a4.minecrafthead.id: 'Custom head ID: %s'
+# appended after head ID
+text.a4.minecrafthead.modified: ' (Modified)'
 
 text.a4.health_modifier.title: Modify Health
 # %2$s - number of input slider
-text.a4.health_modifier.format: "%2$s%%"
+text.a4.health_modifier.format: '%2$s%%'
 text.a4.health_modifier.cancel_warning: Cancelling still consumes the item.
 # %s - new health percentage
 text.a4.health_modifier.result: Your health is set to %s%%.
+
+text.a4.wool.eaten: The wool tasted good, but nothing happened.
 
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 
@@ -158,6 +171,9 @@ text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 text.a4.music_disc_info: |-
   ♪ %s
   %s
+
+subtitles.item.a4.attack_protector.trigger: Disc Activates
+subtitles.item.a4.attack_protector.reset: Disc Charged
 
 # Note:
 # The music name has no official translation

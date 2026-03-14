@@ -11,7 +11,7 @@ $execute align xyz run summon interaction ~.5 ~1 ~.5 { \
 }
 $execute align xyz run summon item_display ~.5 ~1.5 ~.5 { \
   Tags: ["a4.lantern"], data: {"a4/lantern": {id: $(id)}}, \
-  item: {id: "coal", components: {item_model: "a4:misc/lantern"}}, \
+  item: {id: "cod", components: {item_model: "a4:misc/lantern"}}, \
   brightness: {block: 15, sky: 15} \
 }
 $execute align xyz run summon text_display ~.5 ~.5 ~.5 { \

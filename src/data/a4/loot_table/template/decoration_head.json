@@ -1,0 +1,23 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "player_head",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "custom_data": "{'a4/decor_head': 1b}",
+                "!equippable": {},
+                "!enchantments": {}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

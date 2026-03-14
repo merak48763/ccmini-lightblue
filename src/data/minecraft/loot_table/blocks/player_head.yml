@@ -1,0 +1,30 @@
+type: block
+pools:
+  - rolls: 1
+    entries:
+      - type: item
+        name: player_head
+        functions:
+          - function: copy_components
+            source: block_entity
+            include:
+              - profile
+              - note_block_sound
+              - custom_name
+              - custom_data  # custom entry
+          # custom entry
+          - function: filtered
+            item_filter:
+              predicates:
+                custom_data: '{''a4/decor_head'': 1b}'
+            on_pass:
+              - function: copy_components
+                source: block_entity
+                include:
+                  - item_name
+                  - lore
+              - function: set_components
+                components:
+                  '!equippable': {}
+                  '!enchantments': {}
+random_sequence: blocks/player_head

@@ -6,7 +6,7 @@
         "items": [
           {
             "predicates": {
-              "custom_data": "{'a4/item_id': 'aoe_armor'}"
+              "custom_data": {"a4/item_id": "aoe_armor"}
             }
           }
         ],
@@ -14,7 +14,7 @@
           "equipment": {
             "head": {
               "predicates": {
-                "custom_data": "{'a4/item_id': 'aoe_armor'}"
+                "custom_data": {"a4/item_id": "aoe_armor"}
               }
             }
           },
@@ -34,7 +34,7 @@
           "equipment": {
             "head": {
               "predicates": {
-                "custom_data": "{'a4/item_id': 'aoe_armor'}"
+                "custom_data": {"a4/item_id": "aoe_armor"}
               }
             }
           }

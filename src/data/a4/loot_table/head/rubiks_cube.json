@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "a4:template/decoration_head",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.minecrafthead", "with": [{"translate": "item.a4.minecrafthead.125074"}]},
+                "lore": [
+                  {"translate": "text.a4.minecrafthead.id", "with": ["125074"], "color": "gray", "italic": false},
+                  {"text": "www.minecraft-heads.com", "color": "blue", "italic": false}
+                ],
+                "profile": {
+                  "texture": "a4:entity/player/head/125074"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

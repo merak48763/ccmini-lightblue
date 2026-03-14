@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "eat_wool": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {"a4/item_id": "wool"}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:item/wool/eat"
+  }
+}

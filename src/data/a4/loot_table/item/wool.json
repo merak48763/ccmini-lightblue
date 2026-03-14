@@ -11,11 +11,17 @@
               "function": "set_components",
               "components": {
                 "lore": [
-                  {"translate": "item.a4.wool.desc.1", "color": "#ddffff", "italic": false, "underlined": true}
+                  {"translate": "item.a4.wool.desc.1", "color": "#ddffff", "italic": false},
+                  {"translate": "item.a4.wool.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.a4.wool.desc.2", "color": "#f0f0f0", "italic": false},
+                  {"translate": "item.a4.wool.desc.3", "color": "#f0f0f0", "italic": false}
                 ],
                 "rarity": "epic",
                 "enchantment_glint_override": true,
-                "max_stack_size": 4
+                "custom_data": "{'a4/item_id': 'wool'}",
+                "max_stack_size": 4,
+                "consumable": {},
+                "food": {"nutrition": 0, "saturation": 0, "can_always_eat": true}
               }
             }
           ]
