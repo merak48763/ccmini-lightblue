@@ -54,6 +54,10 @@ item.a4.translucent_sword: Phantom Sword
 item.a4.translucent_sword.desc.1: This weapon deals magic damage
 item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
+item.a4.cake_fork: Cake Fork
+item.a4.cake_fork.desc.1: This weapon destroys mount structures
+item.a4.cake_fork.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
+
 item.a4.aoe_armor: Sparkles
 # The description uses built-in "When on Head" text
 # %s - Absorption

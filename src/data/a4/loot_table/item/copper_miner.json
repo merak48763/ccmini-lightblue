@@ -38,6 +38,11 @@
                   "seconds": 0.5,
                   "cooldown_group": "a4:copper_miner"
                 },
+                "use_effects": {
+                  "can_sprint": true,
+                  "speed_multiplier": 1,
+                  "interact_vibrations": false
+                },
                 "!enchantments": {},
                 "!enchantable": {}
               }
