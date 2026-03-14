@@ -10,7 +10,6 @@ data modify storage codex:archives root."a4:enchantment/fire_bane" set value { \
   insertions: [ \
     { \
       type: "lookup", values: ["+2.5", "+5", "+7.5", "+10", "+12.5"], \
-      fallback: {translate: "enchantment.a4.fire_bane.generic.1"}, \
       generic: {translate: "enchantment.a4.fire_bane.generic.1"}, \
       base_style: {color: "#9999ff"} \
     } \
@@ -52,7 +51,6 @@ data modify storage codex:archives root."a4:enchantment/chaos" set value { \
   insertions: [ \
     { \
       type: "lookup", values: ["00:05", "00:10", "00:15"], \
-      fallback: {translate: "enchantment.a4.chaos.generic.1"}, \
       generic: {translate: "enchantment.a4.chaos.generic.1"}, \
       base_style: {color: "#ff99ff"} \
     }, \

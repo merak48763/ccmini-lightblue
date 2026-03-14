@@ -28,7 +28,7 @@ data_pack:
   min_format: [94, 1]
   max_format: 94
   load:
-    - dependency/mc-codex-data-v1.4.1.zip
+    - dependency/mc-codex-data-v1.4.2.zip
     - dependency/algol-core-data.zip
     - dependency/algol-fancywoolbox-data.zip
     - src
