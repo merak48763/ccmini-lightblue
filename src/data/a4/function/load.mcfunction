@@ -14,7 +14,7 @@ scoreboard objectives add a4.unbreakable_count dummy
 execute unless data storage a4:puzzle lanterns \
   run data modify storage a4:puzzle lanterns set value {1: 0b, 2: 0b, 3: 0b, 4: 0b, 5: 0b, 6: 0b}
 execute unless data storage a4:puzzle penalty \
-  run data modify storage a4:puzzle penalty set value 8d
+  run data modify storage a4:puzzle penalty set value 8
 # 1: health modifier item
 data modify storage a4:dialog dialogs set value { \
   1: { \
@@ -30,6 +30,9 @@ data modify storage a4:dialog dialogs set value { \
 
 # codex data
 function a4:codex/load_desc
+
+# reset marker
+execute as @e[tag=a4.woolbox, type=marker, limit=1] at @s run function a4:load/reset_marker/woolbox
 
 # start low frequency loop
 schedule function a4:puzzle/sync 1t replace

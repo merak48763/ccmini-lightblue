@@ -7,14 +7,14 @@ dispatch :storage[a4:puzzle] to struct PuzzleData {
   /// [5]: × 2 \
   /// [6]: ×16
   /// 
-  /// Solution: 51
+  /// Solution (before hashing): 51
   lanterns?: struct LanternStates {
     [#[integer(min=1, max=6)] string]: boolean,
   },
   /// When present, the puzzle is solved
   solved?: struct {},
   /// Damage penalty
-  penalty?: double,
+  penalty?: int,
 }
 
 dispatch :storage[a4:dialog] to struct {
@@ -61,4 +61,7 @@ dispatch a4:macro["dialog"] to struct {
 dispatch a4:macro["attribute"] to struct {
   /// Attribute modifier amount
   amount?: double @ 0..1,
+}
+dispatch a4:macro["puzzle_hash"] to struct {
+  value?: int,
 }
