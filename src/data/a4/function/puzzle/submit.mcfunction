@@ -1,3 +1,8 @@
+# @s: the player
+
+# can only be solved once
+execute if data storage a4:puzzle solved run return fail
+
 # calculate submission value
   # 2^0
   execute store result score #submission a4.v \
@@ -29,4 +34,6 @@ execute store result score #submission a4.v \
   run function a4:puzzle/submit/hash with storage a4:op macro.puzzle_hash
 
 # check answer
-return run execute if score #submission a4.v matches 254731427
+execute if score #submission a4.v matches 254731427 \
+  run return run function a4:puzzle/submit/correct
+function a4:puzzle/submit/wrong
