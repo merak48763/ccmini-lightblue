@@ -1,3 +1,7 @@
+# check context
+execute if entity @s[tag=!a4.ctx.submit] \
+  run return run tellraw @s {translate: "text.a4.puzzle.cheat_detected", color: "red"}
+
 # mark puzzle as solved
 data modify storage a4:puzzle solved set value {}
 # update entity & blocks

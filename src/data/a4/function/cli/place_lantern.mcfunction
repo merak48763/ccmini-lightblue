@@ -1,5 +1,7 @@
 # $(id): ID of lantern
 
+execute if entity @s[gamemode=!creative, gamemode=!spectator] run return fail
+
 setblock ~ ~ ~ reinforced_deepslate
 $execute align xyz run summon interaction ~.5 ~1 ~.5 { \
   height: .75, width: .5, response: 1b, Invulnerable: 1b, \

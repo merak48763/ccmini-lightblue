@@ -149,7 +149,10 @@ text.a4.clue_4.2: ' is not greater than that on the left half.'
 text.a4.clue_5.1: 'The states of #1 #3 and #5 are not all the same.'
 text.a4.clue_6.1: The sum of the indices of all lit lanterns is even.
 
-text.a4.puzzle_submit: Submit
+text.a4.puzzle.submit: Submit
+text.a4.puzzle.cheat_detected: |-
+  Y-You… you cheating bastard… you can't do that…
+  That is not how this game works!
 
 text.a4.infinite_food: Can be infinitely eaten
 # %s - max stack size

@@ -1,3 +1,6 @@
+# reset context tag
+tag @s remove a4.ctx.submit
+
 # handle dialog input
 execute if score @s a4.active_dialog matches 1.. \
   run function a4:dialog/handle_input
