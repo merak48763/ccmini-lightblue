@@ -1,0 +1,61 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "recovery_compass",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.fire_dagger"},
+                "lore": [
+                  [
+                    {"translate": "enchantment.minecraft.fire_aspect", "color": "gray", "italic": false},
+                    " ",
+                    {"translate": "enchantment.level.1"}
+                  ],
+                  {"translate": "item.a4.fire_dagger.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.a4.fire_dagger.lore.1", "color": "#d0d0d0", "italic": false}
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["enchantments"]
+                },
+                "rarity": "common",
+                "unbreakable": {},
+                "item_model": "a4:fire_dagger",
+                "custom_data": "{static_description: [{id: 'minecraft:enchantment/fire_aspect', context_number: 1}]}",
+                "max_stack_size": 1,
+                "attribute_modifiers": [
+                  {
+                    "type": "attack_damage",
+                    "id": "base_attack_damage",
+                    "amount": 1,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "attack_speed",
+                    "id": "base_attack_speed",
+                    "amount": -2,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "tool": {
+                  "rules": [],
+                  "can_destroy_blocks_in_creative": false
+                },
+                "enchantments": {
+                  "a4:zzz/item/fire_dagger": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

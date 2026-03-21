@@ -1,0 +1,25 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "splash_potion",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "lore": [
+                  {"translate": "text.a4.stack_size", "with": ["16"], "color": "gray", "italic": false}
+                ],
+                "max_stack_size": 16,
+                "potion_contents": "healing"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

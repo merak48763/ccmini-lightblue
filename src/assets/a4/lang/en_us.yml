@@ -14,6 +14,9 @@ item.minecraft.lingering_potion.effect.a4.notch_apple: Splash Enchanted Golden A
 # Reference: JJK
 item.a4.lingering_notch_apple.lore.1: '“Domain Expansion”'
 
+item.minecraft.potion.effect.a4.very_strong_healing: Emergency Healing Potion
+item.a4.healing_potion_plus.desc.1: Can be consumed in 0.2 seconds
+
 # About "hr":
 # They are horizontal line decoration on item tooltips
 # '^(' is prefix decoration; ')$' is suffix decoration
@@ -53,6 +56,10 @@ item.a4.copper_miner.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 item.a4.translucent_sword: Phantom Sword
 item.a4.translucent_sword.desc.1: This weapon deals magic damage
 item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
+item.a4.fire_dagger: Blazing Dagger
+item.a4.fire_dagger.lore.1: Mobs in area 4 become weaker when on fire
+item.a4.fire_dagger.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.a4.cake_fork: Cake Fork
 item.a4.cake_fork.desc.1: This weapon destroys mount structures
@@ -136,6 +143,7 @@ enchantment.a4.chaos.generic.1: '[5 * lvl] seconds'
 
 # Spawned by the trap offhand
 entity.a4.offhand_warden: You messed it up LOL
+entity.a4.trader: Labyrinth Merchant
 
 text.a4.clue_1.1: If at least 2 lanterns are lit,
 text.a4.clue_1.2: ' then #6 must be one of them.'
@@ -174,6 +182,8 @@ text.a4.health_modifier.result: Your health is set to %s%%.
 text.a4.wool.eaten: The wool tasted good, but nothing happened.
 
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
+
+text.a4.tutorial.take_item: Interact to take item
 
 # %1$s - music name
 # %2$s - URL
