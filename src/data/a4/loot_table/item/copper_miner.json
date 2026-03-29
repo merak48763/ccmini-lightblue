@@ -32,7 +32,14 @@
                 "item_model": "a4:copper_miner",
                 "custom_data": "{'a4/infinite': 1b}",
                 "consumable": {
-                  "consume_seconds": 0.8
+                  "consume_seconds": 0.8,
+                  "sound": "block.copper_grate.hit",
+                  "on_consume_effects": [
+                    {
+                      "type": "play_sound",
+                      "sound": "block.copper_grate.break"
+                    }
+                  ]
                 },
                 "use_cooldown": {
                   "seconds": 0.5,

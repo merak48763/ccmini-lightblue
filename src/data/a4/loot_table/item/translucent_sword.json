@@ -20,12 +20,12 @@
                   ]
                 ],
                 "rarity": "common",
-                "unbreakable": {},
                 "item_model": "a4:translucent_sword",
                 "damage_type": "a4:player_magic_attack",
                 "enchantments": {
                   "fire_aspect": 2,
-                  "a4:fire_bane": 2
+                  "a4:fire_bane": 2,
+                  "unbreaking": 3
                 }
               }
             }

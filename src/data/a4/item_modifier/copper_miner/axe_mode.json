@@ -35,7 +35,7 @@
       {
         "attribute": "mining_efficiency",
         "id": "a4:copper_miner",
-        "amount": 2,
+        "amount": 5,
         "operation": "add_value",
         "slot": "mainhand"
       }

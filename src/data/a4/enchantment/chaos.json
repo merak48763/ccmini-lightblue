@@ -4,9 +4,9 @@
   "primary_items": "#enchantable/melee_weapon",
   "weight": 1,
   "max_level": 3,
-  "min_cost": {"base": 0, "per_level_above_first": 0},
-  "max_cost": {"base": 0, "per_level_above_first": 0},
-  "anvil_cost": 0,
+  "min_cost": {"base": 5, "per_level_above_first": 8},
+  "max_cost": {"base": 55, "per_level_above_first": 8},
+  "anvil_cost": 2,
   "slots": [
     "mainhand"
   ],

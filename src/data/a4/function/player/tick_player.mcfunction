@@ -10,3 +10,4 @@ execute if score @s a4.active_dialog matches 1.. \
   run scoreboard players enable @s a4.form_input
 
 function a4:item/unbreakable_armor/tick_player
+function a4:item/eclipse_rune/tick_player

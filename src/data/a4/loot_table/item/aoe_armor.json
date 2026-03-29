@@ -46,7 +46,6 @@
                 "tooltip_display": {
                   "hidden_components": ["trim"]
                 },
-                "unbreakable": {},
                 "trim": {
                   "pattern": "spire",
                   "material": "gold"
@@ -54,7 +53,8 @@
                 "custom_data": "{'a4/item_id': 'aoe_armor'}",
                 "enchantments": {
                   "protection": 2,
-                  "thorns": 3
+                  "thorns": 7,
+                  "unbreaking": 3
                 }
               }
             }

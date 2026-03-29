@@ -7,6 +7,7 @@ dispatch mcdoc:custom_data["a4/item_id"] to enum(string) ItemId {
   HealthModifier = "health_modifier",
   AoeArmor = "aoe_armor",
   UnbreakableArmor = "unbreakable_armor",
+  EclipseRune = "eclipse_rune",
 }
 
 dispatch mcdoc:custom_data["a4/copper_miner"] to struct CopperMiner {

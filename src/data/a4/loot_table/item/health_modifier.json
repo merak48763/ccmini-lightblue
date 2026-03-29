@@ -20,11 +20,6 @@
                     {"text": "", "italic": false},
                     {"text": "◆ ", "color": "#ffdd99"},
                     {"translate": "item.a4.health_modifier.desc.2", "color": "#f0f0f0"}
-                  ],
-                  [
-                    {"text": "", "italic": false},
-                    {"text": "◆ ", "color": "#ffdd99"},
-                    {"translate": "item.a4.health_modifier.desc.3", "color": "#f0f0f0"}
                   ]
                 ],
                 "rarity": "rare",

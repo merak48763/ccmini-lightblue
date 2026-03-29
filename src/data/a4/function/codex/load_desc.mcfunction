@@ -16,6 +16,17 @@ data modify storage codex:archives root."a4:enchantment/fire_bane" set value { \
   ] \
 }
 
+data modify storage codex:archives root."a4:enchantment/fire_breach" set value { \
+  title: {translate: "enchantment.a4.fire_breach", color: "#cc88ff", bold: true}, \
+  button_color: 11141375, \
+  details: [ \
+    {translate: "enchantment.a4.fire_breach.desc.1", color: "gray"}, \
+    {translate: "enchantment.a4.fire_breach.desc.2"} \
+  ], \
+  bullets: ["section_header", "section_last_content"], \
+  context_type: "none" \
+}
+
 data modify storage codex:archives root."a4:enchantment/slowness_bane" set value { \
   title: {translate: "enchantment.a4.slowness_bane", color: "#cc88ff", bold: true}, \
   button_color: 11141375, \
