@@ -10,7 +10,7 @@ item.a4.bad_apple.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 item.minecraft.splash_potion.effect.a4.notch_apple: Splash Enchanted Golden Apple Juice
 item.a4.splash_notch_apple.lore.1: Be careful not to splash it on mobs
 
-item.minecraft.lingering_potion.effect.a4.notch_apple: Splash Enchanted Golden Apple Juice
+item.minecraft.lingering_potion.effect.a4.notch_apple: Lingering Enchanted Golden Apple Juice
 # Reference: JJK
 item.a4.lingering_notch_apple.lore.1: '“Domain Expansion”'
 
