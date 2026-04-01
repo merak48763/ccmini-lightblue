@@ -1,0 +1,64 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "leather_boots",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "lore": [
+                  "",
+                  {"translate": "item.a4.fast_armor.lore.1", "color": "#d0d0d0", "italic": false}
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["dyed_color", "trim"]
+                },
+                "dyed_color": 0,
+                "trim": {
+                  "pattern": "wayfinder",
+                  "material": "lapis"
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "armor",
+                    "id": "armor.boots",
+                    "amount": 0,
+                    "operation": "add_value",
+                    "slot": "feet",
+                    "display": {
+                      "type": "override",
+                      "value": [" ", {"translate": "attribute.modifier.equals.0", "with": ["0", {"translate": "attribute.name.armor"}], "color": "gray"}]
+                    }
+                  },
+                  {
+                    "type": "movement_speed",
+                    "id": "armor.boots",
+                    "amount": 0.1,
+                    "operation": "add_multiplied_total",
+                    "slot": "feet"
+                  },
+                  {
+                    "type": "attack_speed",
+                    "id": "armor.boots",
+                    "amount": 0.16,
+                    "operation": "add_multiplied_base",
+                    "slot": "feet"
+                  }
+                ],
+                "enchantments": {
+                  "protection": 3,
+                  "feather_falling": 2,
+                  "unbreaking": 5
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -28,7 +28,7 @@ item.a4.roar_horn: Horn of Chaos
 # Reference: The same horn in Cartocraft 2
 item.a4.roar_horn.lore.1: That familiar horn
 item.a4.roar_horn.lore.2: Max volume recommended
-item.a4.roar_horn.desc.1: &when_used 'When Used:'
+item.a4.roar_horn.desc.1: &when_used 'When used:'
 # %s - Wither III (00:07)
 item.a4.roar_horn.desc.2: Applies %s to all nearby creatures
 item.a4.roar_horn.desc.3: (Including self)
@@ -37,7 +37,7 @@ item.a4.roar_horn.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 item.a4.health_modifier: Shard of Life's Dominion
 item.a4.health_modifier.lore.1: Apple flavor
 item.a4.health_modifier.lore.2: …Why are there so many apples in this area?
-item.a4.health_modifier.desc.1: 'When Consumed:'
+item.a4.health_modifier.desc.1: 'When consumed:'
 item.a4.health_modifier.desc.2: Set health to desired percentage
 item.a4.health_modifier.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
@@ -84,6 +84,18 @@ item.a4.unbreakable_armor.desc.1: 'For each unbreakable armor piece:'
 item.a4.unbreakable_armor.desc.2: (Stacks up to %s)
 item.a4.unbreakable_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
+# Item name: golden helmet
+item.a4.extra_reach_armor.lore.1: You're now saved
+item.a4.extra_reach_armor.lore.2: If you haven't already been
+
+item.a4.fire_armor: Phosphor
+item.a4.fire_armor.desc.1: 'When on fire:'
+# Some attribute modifier text lines
+item.a4.fire_armor.hr: ^(.-.-.-.-.-.-.-.-.-.u.u.)$
+
+# Item name: leather boots
+item.a4.fast_armor.lore.1: Faster, much faster!
+
 item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
 # %s - -40%
@@ -93,6 +105,9 @@ item.a4.attack_protector.desc.2: '%s Damage reduction to 2nd attack'
 item.a4.attack_protector.desc.3: 'After killing a mob:'
 item.a4.attack_protector.desc.4: Reset attack counter
 item.a4.attack_protector.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
+item.a4.defensive_offhand: Iron Wall
+item.a4.defensive_offhand.lore.1: Blocks attacks like a shield
 
 item.a4.eclipse_rune: Rune of Eclipse
 # The description uses built-in "When in Off Hand" text

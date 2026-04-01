@@ -7,6 +7,7 @@ dispatch mcdoc:custom_data["a4/item_id"] to enum(string) ItemId {
   HealthModifier = "health_modifier",
   AoeArmor = "aoe_armor",
   UnbreakableArmor = "unbreakable_armor",
+  FireArmor = "fire_armor",
   EclipseRune = "eclipse_rune",
 }
 

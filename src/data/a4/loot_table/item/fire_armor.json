@@ -1,0 +1,70 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "copper_leggings",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.fire_armor"},
+                "lore": [
+                  {"translate": "item.a4.fire_armor.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.modifiers.legs", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.fire_armor.desc.1", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "attribute.modifier.plus.0", "with": ["3", {"translate": "attribute.name.attack_damage", "color": "#f0f0f0"}], "color": "#9999ff"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "attribute.modifier.take.1", "with": ["50", {"translate": "attribute.name.armor", "color": "#f0f0f0"}], "color": "#ff9999"}
+                  ]
+                ],
+                "tooltip_display": {
+                  "hidden_components": ["trim"]
+                },
+                "trim": {
+                  "pattern": "silence",
+                  "material": "gold"
+                },
+                "custom_data": "{'a4/item_id': 'fire_armor'}",
+                "attribute_modifiers": [
+                  {
+                    "type": "armor",
+                    "id": "armor.leggings",
+                    "amount": 4,
+                    "operation": "add_value",
+                    "slot": "legs"
+                  },
+                  {
+                    "type": "burning_time",
+                    "id": "armor.leggings",
+                    "amount": 2,
+                    "operation": "add_multiplied_base",
+                    "slot": "legs"
+                  }
+                ],
+                "enchantments": {
+                  "protection": 2,
+                  "unbreaking": 2
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
