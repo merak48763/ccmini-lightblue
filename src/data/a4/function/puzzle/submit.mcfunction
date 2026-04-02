@@ -1,4 +1,5 @@
 # @s: the player
+# origin: the interaction
 
 # can only be solved once
 execute if data storage a4:puzzle solved run return fail

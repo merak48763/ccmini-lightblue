@@ -182,6 +182,12 @@ text.a4.clue_5.1: 'The states of #1 #3 and #5 are not all the same.'
 text.a4.clue_6.1: The sum of the indices of all lit lanterns is even.
 
 text.a4.puzzle.submit: Submit
+# %1$s - arrow symbol
+# %2$s - damage amount
+text.a4.puzzle.penalty: |-
+  Incorrect submission
+  %s %s damage
+text.a4.puzzle.solved: The wool is unlocked!
 text.a4.puzzle.cheat_detected: |-
   Y-You… you cheating bastard… you can't do that…
   That is not how this game works!
@@ -207,7 +213,13 @@ text.a4.wool.eaten: The wool tasted good, but nothing happened.
 
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 
-text.a4.tutorial.take_item: Interact to take item
+text.a4.tutorial.take_item: Interact to get the item
+text.a4.tutorial.puzzle: |-
+  The wool is locked by a puzzle.
+  Find 6 clues to help you solve it!
+  The first clue is in front of you.
+text.a4.tutorial.lantern: Interact to turn the lanterns on or off
+text.a4.mimic_trap: Mimics here don't bite you
 
 # %1$s - music name
 # %2$s - URL
