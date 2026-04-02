@@ -130,6 +130,11 @@ item.a4.wool.desc.2: Scintilla Labyrinth
 item.a4.wool.desc.3: Made by Merak
 item.a4.wool.hr: ^(.-.-.-.-.-.-.-.-.u.)$
 
+# About enchantment description:
+# These description are displayed in the Book of the Universe Cat
+# https://github.com/merak48763/mc-codex
+# Use the same style/wording as the vanilla descriptions
+
 enchantment.a4.fire_bane: Scorching
 # %1$s - damage bonus
 enchantment.a4.fire_bane.desc.1: &attack_burning_mob 'When attacking mobs on fire:'
