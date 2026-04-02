@@ -27,7 +27,7 @@ item.a4.healing_potion_plus.desc.1: Can be consumed in 0.2 seconds
 item.a4.roar_horn: Horn of Chaos
 # Reference: The same horn in Cartocraft 2
 item.a4.roar_horn.lore.1: That familiar horn
-item.a4.roar_horn.lore.2: Max volume recommended
+item.a4.roar_horn.lore.2: Max volume recommended /s
 item.a4.roar_horn.desc.1: &when_used 'When used:'
 # %s - Wither III (00:07)
 item.a4.roar_horn.desc.2: Applies %s to all nearby creatures
@@ -58,7 +58,6 @@ item.a4.translucent_sword.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
 item.a4.fire_dagger: Blazing Dagger
 item.a4.fire_dagger.lore.1: Mobs in area 4 become weaker when on fire
-item.a4.fire_dagger.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.u.)$
 
 item.a4.cake_fork: Cake Fork
 item.a4.cake_fork.desc.1: This weapon destroys mount structures
@@ -98,9 +97,9 @@ item.a4.fast_armor.lore.1: Faster, much faster!
 
 item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
-# %s - -40%
+# %s - +40%
 item.a4.attack_protector.desc.1: '%s Damage reduction to 1st attack'
-# %s - -20%
+# %s - +20%
 item.a4.attack_protector.desc.2: '%s Damage reduction to 2nd attack'
 item.a4.attack_protector.desc.3: 'After killing a mob:'
 item.a4.attack_protector.desc.4: Reset attack counter

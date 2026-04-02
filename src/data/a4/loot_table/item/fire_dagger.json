@@ -17,7 +17,7 @@
                     " ",
                     {"translate": "enchantment.level.1"}
                   ],
-                  {"translate": "item.a4.fire_dagger.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  "",
                   {"translate": "item.a4.fire_dagger.lore.1", "color": "#d0d0d0", "italic": false}
                 ],
                 "tooltip_display": {

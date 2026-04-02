@@ -23,7 +23,8 @@
                   ],
                   [
                     {"text": "", "italic": false},
-                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
                     {"translate": "item.a4.copper_miner.desc.5", "color": "#f0f0f0"}
                   ]
                 ],
