@@ -1,4 +1,4 @@
-scoreboard players operation @s a4.unbreakable_count = #cur a4.unbreakable_count
+scoreboard players operation @s a4.unbreakable_count = #cur a4.v
 attribute @s armor_toughness modifier remove a4:unbreakable_armor
 
 execute if score @s a4.unbreakable_count matches 0 run return 1

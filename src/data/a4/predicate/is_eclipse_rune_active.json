@@ -1,0 +1,19 @@
+{
+  "condition": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "offhand": {
+        "predicates": {
+          "custom_data": {
+            "a4/item_id": "eclipse_rune"
+          }
+        }
+      },
+      "head": {"items": "air"},
+      "chest": {"items": "air"},
+      "legs": {"items": "air"},
+      "feet": {"items": "air"}
+    }
+  }
+}
