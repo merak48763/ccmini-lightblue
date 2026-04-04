@@ -130,8 +130,11 @@ item.a4.wool.desc.2: Scintilla Labyrinth
 item.a4.wool.desc.3: Made by Merak
 item.a4.wool.hr: ^(.-.-.-.-.-.-.-.-.u.)$
 
+# Only shown in death messages
+item.a4.mob.chaos_spear: Chaotic Spear
+
 # About enchantment description:
-# These description are displayed in the Book of the Universe Cat
+# These descriptions are displayed in the Book of the Universe Cat
 # https://github.com/merak48763/mc-codex
 # Use the same style/wording as the vanilla descriptions
 
@@ -169,8 +172,11 @@ enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
 enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
 enchantment.a4.chaos.generic.1: '[5 * lvl] seconds'
 
+entity.a4.baby_zombie: Tiny that hasn't taken over
+entity.a4.firework_pillager: Gunner
 # Spawned by the trap offhand
 entity.a4.offhand_warden: You messed it up LOL
+entity.a4.shadow_sniper: Shadow Sniper
 entity.a4.trader: Labyrinth Merchant
 
 text.a4.clue_1.1: If at least 2 lanterns are lit,
@@ -192,6 +198,7 @@ text.a4.puzzle.penalty: |-
   Incorrect submission
   %s %s damage
 text.a4.puzzle.solved: The wool is unlocked!
+# Chat message - the number of lines doesn't matter
 text.a4.puzzle.cheat_detected: |-
   Y-You… you cheating bastard… you can't do that…
   That is not how this game works!
@@ -213,10 +220,9 @@ text.a4.health_modifier.cancel_warning: Cancelling does not return the item.
 # %s - new health percentage
 text.a4.health_modifier.result: Your health is set to %s%%.
 
-text.a4.wool.eaten: The wool tasted good, but nothing happened.
-
 text.a4.chaos_enchant_extra_desc: Effects Applied by Chaos
 
+# Text displays
 text.a4.tutorial.take_item: Interact to get the item
 text.a4.tutorial.puzzle: |-
   The wool is locked by a puzzle.
@@ -224,6 +230,12 @@ text.a4.tutorial.puzzle: |-
   The first clue is in front of you.
 text.a4.tutorial.lantern: Interact to turn the lanterns on or off
 text.a4.mimic_trap: Mimics here don't bite you
+
+# Message
+text.a4.tutorial.shadow_sniper: |-
+  Shadow Sniper's arrow deal massive damage to targets in darkness.
+  Protect yourself with light!
+text.a4.wool.eaten: The wool tasted good, but nothing happened.
 
 # %1$s - music name
 # %2$s - URL

@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "damaged": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "predicates": {
+                  "enchantments": [
+                    {"enchantments": "a4:zzz/mob/dark_bane"}
+                  ]
+                }
+              }
+            }
+          },
+          "blocked": false,
+          "type": {
+            "tags": [
+              {"id": "is_projectile", "expected": true}
+            ]
+          }
+        },
+        "player": {
+          "location": {
+            "light": {
+              "light": {"max": 6}
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "a4:entity/shadow_sniper/show_message"
+  }
+}

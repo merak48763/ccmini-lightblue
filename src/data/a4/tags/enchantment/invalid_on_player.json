@@ -1,7 +1,11 @@
 {
   "values": [
+    "a4:zzz/mob/bypass_armor",
     "a4:zzz/mob/common",
     "a4:zzz/mob/crossbow",
-    "a4:zzz/mob/gunner"
+    "a4:zzz/mob/dark_bane",
+    "a4:zzz/mob/gunner",
+    "a4:zzz/mob/invisible_skeleton",
+    "a4:zzz/mob/remove_arrow_effect"
   ]
 }

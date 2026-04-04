@@ -1,0 +1,33 @@
+{
+  "description": {"text": "☠ [A-4] mob/invisible_skeleton", "color": "dark_red"},
+  "supported_items": [],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {"base": 0, "per_level_above_first": 0},
+  "max_cost": {"base": 0, "per_level_above_first": 0},
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "tick": [
+      {
+        "effect": {
+          "type": "ignite",
+          "duration": 10
+        },
+        "requirements": {
+          "condition": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "targeted_entity": {
+              "distance": {
+                "absolute": {"max": 4.5}
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

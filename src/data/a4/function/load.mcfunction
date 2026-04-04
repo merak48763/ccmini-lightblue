@@ -10,6 +10,8 @@ scoreboard objectives add a4.modifying_health dummy
 scoreboard objectives add a4.prot_hurt_count dummy
 scoreboard objectives add a4.unbreakable_count dummy
 
+team add a4.mob
+
 # init data
 execute unless data storage a4:puzzle lanterns \
   run data modify storage a4:puzzle lanterns set value {1: 0b, 2: 0b, 3: 0b, 4: 0b, 5: 0b, 6: 0b}

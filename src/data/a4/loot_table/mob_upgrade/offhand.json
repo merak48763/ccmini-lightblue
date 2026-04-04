@@ -1,0 +1,55 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "shield",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "base_color": "black",
+                "banner_patterns": [
+                  {"pattern": "flower", "color": "orange"}
+                ]
+              }
+            },
+            {
+              "function": "set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "armor",
+                  "id": "a4:mob_random_bonus",
+                  "amount": {
+                    "type": "uniform",
+                    "min": 0.3,
+                    "max": 1
+                  },
+                  "operation": "add_multiplied_base",
+                  "slot": "offhand"
+                },
+                {
+                  "attribute": "armor_toughness",
+                  "id": "a4:mob_random_bonus",
+                  "amount": 2,
+                  "operation": "add_value",
+                  "slot": "offhand"
+                }
+              ],
+              "replace": false
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.25
+        }
+      ]
+    }
+  ]
+}

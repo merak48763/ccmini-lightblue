@@ -102,6 +102,8 @@ item.a4.wool.desc.2: 星火迴廊
 item.a4.wool.desc.3: 區域作者：璇
 item.a4.wool.hr: ^(.-.-.-.-.-.U.)$
 
+item.a4.mob.chaos_spear: 混沌木矛
+
 enchantment.a4.fire_bane: 燒灼
 enchantment.a4.fire_bane.desc.1: &attack_burning_mob 攻擊著火的生物時：
 enchantment.a4.fire_bane.desc.2: '%1$s 額外傷害'
@@ -112,21 +114,12 @@ enchantment.a4.fire_breach.desc.1: *attack_burning_mob
 enchantment.a4.fire_breach.desc.2: 無視目標的盔甲
 
 enchantment.a4.slowness_bane: WD-40
-# %1$s - Slowness
-# %2$s - damage bonus
-# %3$s - Slowness
-# %4$s - Speed
 enchantment.a4.slowness_bane.desc.1: 攻擊有%s的生物時：
 enchantment.a4.slowness_bane.desc.2: '%2$s 額外傷害'
 enchantment.a4.slowness_bane.desc.3: 解除目標的%3$s
 enchantment.a4.slowness_bane.desc.4: 附加%4$s (00:08)
 
 enchantment.a4.chaos: 混沌
-# %1$s - effect duration
-# %2$s - Slowness
-# %3$s - Weakness
-# %4$s - Speed
-# %5$s - Slowness
 enchantment.a4.chaos.desc.1: 攻擊時：
 enchantment.a4.chaos.desc.2: 附加隨機一種效果：
 enchantment.a4.chaos.desc.3: ① %2$s (%1$s)
@@ -135,8 +128,10 @@ enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
 enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
 enchantment.a4.chaos.generic.1: '[5 × 等級] 秒'
 
-# Spawned by the trap offhand
+entity.a4.baby_zombie: 還沒當家的小鬼
+entity.a4.firework_pillager: 重砲手
 entity.a4.offhand_warden: 哈哈你搞砸了
+entity.a4.shadow_sniper: 暗影狙擊手
 entity.a4.trader: 迷宮商人
 
 text.a4.clue_1.1: 如果有至少 2 個燈籠是點亮的，
@@ -169,8 +164,6 @@ text.a4.health_modifier.format: '%2$s%%'
 text.a4.health_modifier.cancel_warning: 取消後不會歸還物品。
 text.a4.health_modifier.result: 你的生命值已經設定為 %s%%。
 
-text.a4.wool.eaten: 羊毛的味道還不錯，但什麼事都沒有發生。
-
 text.a4.chaos_enchant_extra_desc: 「混沌」附加的效果
 
 text.a4.tutorial.take_item: 互動以取得物品
@@ -180,6 +173,11 @@ text.a4.tutorial.puzzle: |-
   第一個線索在你面前。
 text.a4.tutorial.lantern: 互動以開關燈籠
 text.a4.mimic_trap: 這裡的寶箱怪不會咬你
+
+text.a4.tutorial.shadow_sniper: |-
+  暗影狙擊手會對黑暗中的目標提升傷害。
+  用光源保護自己吧！
+text.a4.wool.eaten: 羊毛的味道還不錯，但什麼事都沒有發生。
 
 text.a4.music_disc_info: |-
   ♪ %s

@@ -1,3 +1,5 @@
+execute if entity @s[gamemode=!creative, gamemode=!spectator] run return fail
+
 execute align xyz run summon mannequin ~.5 ~ ~.5 { \
   immovable: 1b, Invulnerable: 1b, \
   Tags: ["a4.trader"], \

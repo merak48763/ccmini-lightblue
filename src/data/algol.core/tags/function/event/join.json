@@ -4,6 +4,7 @@
     "a4:item/attack_protector/init_score",
     "a4:dialog/close",
     "a4:item/unbreakable_armor/reset",
-    "a4:item/wool/reset_message"
+    "a4:item/wool/reset_message",
+    "a4:entity/shadow_sniper/reset_message"
   ]
 }

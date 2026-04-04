@@ -12,7 +12,7 @@
   "effects": {
     "crossbow_charge_time": {
       "type": "add",
-      "value": 8.25
+      "value": 4.75
     },
     "crossbow_charging_sounds": [
       {

@@ -1,0 +1,22 @@
+{
+  "description": {"text": "☠ [A-4] mob/bypass_armor", "color": "dark_red"},
+  "supported_items": [],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {"base": 0, "per_level_above_first": 0},
+  "max_cost": {"base": 0, "per_level_above_first": 0},
+  "anvil_cost": 0,
+  "slots": [
+    "hand"
+  ],
+  "effects": {
+    "armor_effectiveness": [
+      {
+        "effect": {
+          "type": "add",
+          "value": -1
+        }
+      }
+    ]
+  }
+}

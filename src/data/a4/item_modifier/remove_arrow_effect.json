@@ -1,0 +1,12 @@
+[
+  {
+    "function": "set_item",
+    "item": "arrow"
+  },
+  {
+    "function": "set_components",
+    "components": {
+      "!potion_contents": {}
+    }
+  }
+]
