@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "command": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "loot": ["codex:book"],
+    "function": "triggerlexica:advancement_cleanup"
+  }
+}
