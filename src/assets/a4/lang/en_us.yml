@@ -95,6 +95,16 @@ item.a4.fire_armor.hr: ^(.-.-.-.-.-.-.-.-.-.u.u.)$
 # Item name: leather boots
 item.a4.fast_armor.lore.1: Faster, much faster!
 
+# Reference: "Absolute Cinema" meme
+# Despite being translatable, it doesn't really need to be localized
+item.a4.cinnabar_mask: Absolute Cinnabar
+item.a4.cinnabar_mask.lore.1: A mask made of red toxic mineral
+# The description uses built-in "When on Head" text
+item.a4.cinnabar_mask.desc.1: 'Every 30 seconds:'
+# %s - Absorption (00:30)
+item.a4.cinnabar_mask.desc.2: Applies %s
+item.a4.cinnabar_mask.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
+
 item.a4.attack_protector: Music Disc
 # The description uses built-in "When in Off Hand" text
 # %s - +40%
@@ -172,6 +182,7 @@ enchantment.a4.chaos.desc.5: ③ %4$s (%1$s)
 enchantment.a4.chaos.desc.6: ④ %5$s (%1$s)
 enchantment.a4.chaos.generic.1: '[5 * lvl] seconds'
 
+# Reference: 26.1 title - "Tiny Takeover"
 entity.a4.baby_zombie: Tiny that hasn't taken over
 entity.a4.firework_pillager: Gunner
 # Spawned by the trap offhand

@@ -76,6 +76,12 @@ item.a4.fire_armor.hr: ^(.-.-.-.-.-.-.-.-.)$
 
 item.a4.fast_armor.lore.1: 快，還要更快！
 
+item.a4.cinnabar_mask: Absolute Cinnabar
+item.a4.cinnabar_mask.lore.1: 用紅色有毒礦物製成的面具
+item.a4.cinnabar_mask.desc.1: 每 30 秒：
+item.a4.cinnabar_mask.desc.2: 獲得%s
+item.a4.cinnabar_mask.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.U.)$
+
 item.a4.attack_protector: 唱片
 item.a4.attack_protector.desc.1: '%s 對第 1 次攻擊的傷害減免'
 item.a4.attack_protector.desc.2: '%s 對第 2 次攻擊的傷害減免'

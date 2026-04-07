@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "a4:item/chiseled_cinnabar"
+  }
+}

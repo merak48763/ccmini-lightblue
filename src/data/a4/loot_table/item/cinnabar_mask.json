@@ -1,0 +1,60 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "recovery_compass",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "item_name": {"translate": "item.a4.cinnabar_mask", "bold": true},
+                "lore": [
+                  {"translate": "item.a4.cinnabar_mask.lore.1", "color": "#d0d0d0", "italic": false},
+                  {"translate": "item.a4.cinnabar_mask.hr", "font": "a4:hr", "color": "dark_gray", "italic": false, "shadow_color": 0},
+                  {"translate": "item.modifiers.head", "color": "gray", "italic": false},
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.cinnabar_mask.desc.1", "color": "#f0f0f0"}
+                  ],
+                  [
+                    {"text": "", "italic": false},
+                    {"text": "◆ ", "font": "a4:indent"},
+                    {"text": "▶ ", "color": "#ffdd99"},
+                    {"translate": "item.a4.cinnabar_mask.desc.2", "with": [{"translate": "potion.withDuration", "with": [{"translate": "effect.minecraft.absorption"}, "00:30"], "color": "#9999ff"}], "color": "#f0f0f0"}
+                  ]
+                ],
+                "rarity": "common",
+                "item_model": "a4:cinnabar_mask",
+                "custom_data": "{'a4/item_id': 'cinnabar_mask', static_description: [{id: 'minecraft:effect/absorption', context_number: 0}]}",
+                "equippable": {
+                  "slot": "head",
+                  "equip_sound": {"sound_id": "a4:item.cinnabar_mask.equip"}
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "max_health",
+                    "id": "armor.helmet",
+                    "amount": -4,
+                    "operation": "add_value",
+                    "slot": "head"
+                  },
+                  {
+                    "type": "armor",
+                    "id": "armor.helmet",
+                    "amount": 1,
+                    "operation": "add_value",
+                    "slot": "head"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

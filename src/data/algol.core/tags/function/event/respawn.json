@@ -1,5 +1,6 @@
 {
   "values": [
+    "a4:item/cinnabar_mask/reset_cooldown",
     "a4:item/attack_protector/reset",
     "a4:item/unbreakable_armor/reset"
   ]

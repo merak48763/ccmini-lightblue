@@ -23,6 +23,18 @@
     ],
     "subtitle": "subtitles.item.a4.attack_protector.reset"
   },
+  "item.cinnabar_mask.equip": {
+    "sounds": [
+      "a4:cinnabar/place1",
+      "a4:cinnabar/place2",
+      "a4:cinnabar/place3",
+      "a4:cinnabar/place4",
+      "a4:cinnabar/place5",
+      "a4:cinnabar/place6",
+      "a4:cinnabar/place7"
+    ],
+    "subtitle": "subtitles.item.armor.equip"
+  },
   "item.heavy_crossbow.loading_start": {
     "sounds": [
       {"name": "item/crossbow/loading_start", "volume": 0.7, "pitch": 0.6}
