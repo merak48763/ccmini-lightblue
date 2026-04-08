@@ -1,0 +1,15 @@
+{
+  "function": "filtered",
+  "item_filter": {
+    "predicates": {
+      "enchantments": [
+        {"levels": {"min": 1}}
+      ]
+    }
+  },
+  "on_fail": {
+    "function": "enchant_with_levels",
+    "options": "#a4:on_random_loot",
+    "levels": 11
+  }
+}

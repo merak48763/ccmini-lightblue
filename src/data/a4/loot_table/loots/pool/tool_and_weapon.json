@@ -1,0 +1,72 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 2,
+          "type": "item",
+          "name": "copper_sword"
+        },
+        {
+          "weight": 3,
+          "type": "item",
+          "name": "copper_sword",
+          "functions": [
+            {
+              "function": "set_enchantments",
+              "enchantments": {
+                "a4:fire_bane": 1,
+                "fire_aspect": 1
+              }
+            }
+          ]
+        },
+        {
+          "weight": 5,
+          "type": "item",
+          "name": "copper_pickaxe"
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "copper_axe"
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "copper_axe",
+          "functions": [
+            {
+              "function": "set_enchantments",
+              "enchantments": {
+                "smite": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "copper_spear"
+        },
+        {
+          "weight": 2,
+          "type": "item",
+          "name": "bow"
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "crossbow"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "a4:loots/pool/tool_and_weapon"
+}

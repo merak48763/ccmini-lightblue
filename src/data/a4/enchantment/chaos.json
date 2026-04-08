@@ -2,7 +2,7 @@
   "description": {"translate": "enchantment.a4.chaos"},
   "supported_items": "#enchantable/weapon",
   "primary_items": "#enchantable/melee_weapon",
-  "weight": 1,
+  "weight": 3,
   "max_level": 3,
   "min_cost": {"base": 5, "per_level_above_first": 8},
   "max_cost": {"base": 55, "per_level_above_first": 8},

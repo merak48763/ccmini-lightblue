@@ -1,0 +1,166 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "cooked_chicken",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 14,
+                "max": 18
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "stripped_mangrove_wood",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 10,
+                "max": 14
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "coal",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 14,
+                "max": 18
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "arrow",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 14,
+                "max": 18
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "golden_apple",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "chipped_anvil"
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "copper_block",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 3,
+          "type": "item",
+          "name": "book",
+          "functions": [
+            {
+              "function": "reference",
+              "name": "a4:loot_random_enchant"
+            }
+          ]
+        },
+        {
+          "weight": 2,
+          "type": "loot_table",
+          "value": "a4:loots/pool/enchanted_book"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "a4:loots/pool/tool_and_weapon",
+          "functions": [
+            {
+              "function": "reference",
+              "name": "a4:loot_random_enchant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "a4:loots/pool/armor",
+          "functions": [
+            {
+              "function": "reference",
+              "name": "a4:loot_random_enchant"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "a4:loots/chest/big"
+}

@@ -1,0 +1,57 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "enchanted_book",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "stored_enchantments": {
+                  "a4:fire_bane": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "enchanted_book",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "stored_enchantments": {
+                  "a4:fire_bane": 1,
+                  "fire_aspect": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "enchanted_book",
+          "functions": [
+            {
+              "function": "set_components",
+              "components": {
+                "stored_enchantments": {
+                  "a4:fire_bane": 2
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "a4:loots/pool/enchanted_book"
+}
