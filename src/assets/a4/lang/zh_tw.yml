@@ -106,7 +106,7 @@ item.a4.clue: 線索 %s
 item.a4.wool.desc.1: '目標物 #4'
 item.a4.wool.desc.2: 星火迴廊
 item.a4.wool.desc.3: 區域作者：璇
-item.a4.wool.hr: ^(.-.-.-.-.-.U.)$
+item.a4.wool.hr: ^(.-.-.-.-.-.-.U.)$
 
 item.a4.mob.chaos_spear: 混沌木矛
 

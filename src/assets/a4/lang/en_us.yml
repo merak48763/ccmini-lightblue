@@ -138,7 +138,7 @@ item.a4.clue: Clue %s
 item.a4.wool.desc.1: 'Objective #4'
 item.a4.wool.desc.2: Scintilla Labyrinth
 item.a4.wool.desc.3: Made by Merak
-item.a4.wool.hr: ^(.-.-.-.-.-.-.-.-.u.)$
+item.a4.wool.hr: ^(.-.-.-.-.-.-.-.-.-.u.)$
 
 # Only shown in death messages
 item.a4.mob.chaos_spear: Chaotic Spear
