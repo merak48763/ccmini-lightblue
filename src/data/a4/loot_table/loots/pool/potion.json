@@ -1,0 +1,44 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "potion",
+          "functions": [
+            {
+              "function": "set_potion",
+              "id": "strength"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "potion",
+          "functions": [
+            {
+              "function": "set_potion",
+              "id": "swiftness"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "item",
+          "name": "potion",
+          "functions": [
+            {
+              "function": "set_potion",
+              "id": "fire_resistance"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "a4:loots/pool/potion"
+}

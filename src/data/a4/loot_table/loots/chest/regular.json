@@ -87,13 +87,12 @@
         {
           "weight": 2,
           "type": "item",
-          "name": "golden_apple",
-          "functions": [
-            {
-              "function": "set_count",
-              "count": 1
-            }
-          ]
+          "name": "golden_apple"
+        },
+        {
+          "weight": 2,
+          "type": "loot_table",
+          "value": "a4:item/healing_potion"
         },
         {
           "weight": 1,
