@@ -120,7 +120,7 @@ enchantment.a4.fire_breach.desc.1: *attack_burning_mob
 enchantment.a4.fire_breach.desc.2: 無視目標的盔甲
 
 enchantment.a4.slowness_bane: WD-40
-enchantment.a4.slowness_bane.desc.1: 攻擊有%s的生物時：
+enchantment.a4.slowness_bane.desc.1: 攻擊有%1$s的生物時：
 enchantment.a4.slowness_bane.desc.2: '%2$s 額外傷害'
 enchantment.a4.slowness_bane.desc.3: 解除目標的%3$s
 enchantment.a4.slowness_bane.desc.4: 附加%4$s (00:08)

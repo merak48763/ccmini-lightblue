@@ -163,7 +163,7 @@ enchantment.a4.slowness_bane: WD-40
 # %2$s - damage bonus
 # %3$s - Slowness
 # %4$s - Speed
-enchantment.a4.slowness_bane.desc.1: 'When attakcing mobs with %1$s:'
+enchantment.a4.slowness_bane.desc.1: 'When attacking mobs with %1$s:'
 enchantment.a4.slowness_bane.desc.2: '%2$s Damage dealt'
 enchantment.a4.slowness_bane.desc.3: Dispels its %3$s
 enchantment.a4.slowness_bane.desc.4: Inflicts %4$s (00:08)
