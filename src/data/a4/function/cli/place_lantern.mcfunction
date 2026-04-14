@@ -7,8 +7,8 @@ $execute align xyz run summon interaction ~.5 ~1 ~.5 { \
   height: .75, width: .5, response: 1b, Invulnerable: 1b, \
   Tags: ["a4.lantern"], \
   data: { \
-    on_attack: {run: "function a4:puzzle/click_lantern {id: $(id)}"}, \
-    on_interact: {run: "function a4:puzzle/click_lantern {id: $(id)}"} \
+    "al/on_attack": {run: "function a4:puzzle/click_lantern {id: $(id)}"}, \
+    "al/on_interact": {run: "function a4:puzzle/click_lantern {id: $(id)}"} \
   } \
 }
 $execute align xyz run summon item_display ~.5 ~1.5 ~.5 { \

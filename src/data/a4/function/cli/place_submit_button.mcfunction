@@ -5,8 +5,8 @@ execute align xyz run summon interaction ~.5 ~1 ~.5 { \
   height: .25, width: .5, response: 1b, Invulnerable: 1b, \
   Tags: ["a4.submit"], \
   data: { \
-    on_attack: {run: "execute on attacker run function a4:puzzle/submit"}, \
-    on_interact: {run: "execute on target run function a4:puzzle/submit"} \
+    "al/on_attack": {run: "execute on attacker run function a4:puzzle/submit"}, \
+    "al/on_interact": {run: "execute on target run function a4:puzzle/submit"} \
   } \
 }
 execute align xyz run summon item_display ~.5 ~1 ~.5 { \
