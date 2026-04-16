@@ -190,8 +190,9 @@ entity.a4.offhand_warden: You messed it up LOL
 entity.a4.shadow_sniper: Shadow Sniper
 entity.a4.trader: Labyrinth Merchant
 
-text.a4.clue_1.1: Some lit lanterns are adjacent.
-text.a4.clue_2.1: 'If #1 is unlit, then #6 must be unlit.'
+text.a4.clue_1.1: The puzzle consists of 6 lanterns.
+text.a4.clue_1.2: 'If #1 is unlit, then #6 must be unlit.'
+text.a4.clue_2.1: Some lit lanterns are adjacent.
 text.a4.clue_3.1: The number of lit lanterns on the left half
 text.a4.clue_3.2: ' is not equal to that on the right half.'
 text.a4.clue_4.1: If at least 3 lanterns are lit,
