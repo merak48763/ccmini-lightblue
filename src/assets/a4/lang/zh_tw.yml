@@ -141,7 +141,7 @@ entity.a4.shadow_sniper: 暗影狙擊手
 entity.a4.trader: 迷宮商人
 
 text.a4.clue_1.1: 有些點亮的燈籠是相鄰的。
-text.a4.clue_2.1: '如果 #1 是點亮的，則 #6 是熄滅的。'
+text.a4.clue_2.1: '如果 #1 是熄滅的，則 #6 是熄滅的。'
 text.a4.clue_3.1: 左半側點亮燈籠的數量，
 text.a4.clue_3.2: 不等於右半側點亮燈籠的數量。
 text.a4.clue_4.1: 如果有至少 3 個燈籠是點亮的，
