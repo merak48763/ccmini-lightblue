@@ -40,5 +40,16 @@
       ]
     }
   ],
+  "functions": [
+    {
+      "function": "set_components",
+      "components": {
+        "lore": [
+          {"translate": "text.a4.stack_size", "with": ["16"], "color": "gray", "italic": false}
+        ],
+        "max_stack_size": 16
+      }
+    }
+  ],
   "random_sequence": "a4:loots/pool/potion"
 }
