@@ -16,8 +16,7 @@
               "function": "set_lore",
               "mode": "append",
               "lore": [
-                {"translate": "text.a4.clue_2.1", "color": "#dddddd", "italic": false},
-                {"translate": "text.a4.clue_2.2", "color": "#dddddd", "italic": false}
+                {"translate": "text.a4.clue_2.1", "color": "#dddddd", "italic": false}
               ]
             }
           ]

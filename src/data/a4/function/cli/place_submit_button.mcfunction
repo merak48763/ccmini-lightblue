@@ -19,7 +19,7 @@ execute align xyz run summon text_display ~.5 ~.5 ~.5 { \
   Tags: ["a4.submit", "al.refresh"], \
   text: {translate: "text.a4.puzzle.submit"}, \
   transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [1f, 1f, 1f], translation: [0f, -.1f, .501f]}, \
-  brightness: {block: 15, sky: 15} \
+  brightness: {block: 15, sky: 15}, background: 0 \
 }
 execute align xyz run summon text_display ~.5 ~1.5 ~.5 { \
   Tags: ["a4.submit.message", "al.refresh"], \

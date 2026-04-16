@@ -140,17 +140,18 @@ entity.a4.offhand_warden: 哈哈你搞砸了
 entity.a4.shadow_sniper: 暗影狙擊手
 entity.a4.trader: 迷宮商人
 
-text.a4.clue_1.1: 如果有至少 2 個燈籠是點亮的，
-text.a4.clue_1.2: '則 #6 是其中一個。'
-text.a4.clue_2.1: 如果有至少 2 個燈籠是熄滅的，
-text.a4.clue_2.2: '則 #1 是其中一個。'
-text.a4.clue_3.1: 如果有至少 3 個燈籠是點亮的，
-text.a4.clue_3.2: 則從左邊數起第 3 個點亮的燈籠，
-text.a4.clue_3.3: 左邊緊鄰著熄滅的燈籠。
-text.a4.clue_4.1: 右半側點亮燈籠的數量，
-text.a4.clue_4.2: 不多於左半側點亮燈籠的數量。
-text.a4.clue_5.1: '#1、#3、#5 的狀態不完全相同。'
-text.a4.clue_6.1: 點亮的燈籠編號總和是偶數。
+text.a4.clue_1.1: 有些點亮的燈籠是相鄰的。
+text.a4.clue_2.1: '如果 #1 是點亮的，則 #6 是熄滅的。'
+text.a4.clue_3.1: 左半側點亮燈籠的數量，
+text.a4.clue_3.2: 不等於右半側點亮燈籠的數量。
+text.a4.clue_4.1: 如果有至少 3 個燈籠是點亮的，
+text.a4.clue_4.2: 則從左邊數起第 3 個點亮的燈籠，
+text.a4.clue_4.3: 左邊緊鄰著熄滅的燈籠。
+text.a4.clue_5.1: 如果有至少 2 個燈籠是熄滅的，
+text.a4.clue_5.2: 則從左邊數起前 2 個熄滅的燈籠，
+text.a4.clue_5.3: 位置是相鄰的。
+text.a4.clue_6.1: 點亮的燈籠編號總和
+text.a4.clue_6.2: 不是 3 的倍數。
 
 text.a4.puzzle.submit: 提交
 text.a4.puzzle.penalty: |-

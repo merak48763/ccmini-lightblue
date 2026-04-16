@@ -38,6 +38,6 @@ execute store result score #submission a4.v \
 tag @s add a4.ctx.submit
 
 # check answer
-execute if score #submission a4.v matches 29618650 \
+execute if score #submission a4.v matches 1258072215 \
   run return run function a4:puzzle/submit/correct
 function a4:puzzle/submit/wrong
