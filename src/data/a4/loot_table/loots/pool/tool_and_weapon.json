@@ -10,7 +10,7 @@
           "name": "copper_sword"
         },
         {
-          "weight": 3,
+          "weight": 1,
           "type": "item",
           "name": "copper_sword",
           "functions": [
@@ -24,7 +24,7 @@
           ]
         },
         {
-          "weight": 5,
+          "weight": 3,
           "type": "item",
           "name": "copper_pickaxe"
         },

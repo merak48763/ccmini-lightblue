@@ -76,11 +76,13 @@
           "functions": [
             {
               "function": "set_count",
-              "count": {
-                "type": "uniform",
-                "min": 1,
-                "max": 2
-              }
+              "count": 2,
+              "conditions": [
+                {
+                  "condition": "random_chance",
+                  "chance": 0.3
+                }
+              ]
             }
           ]
         },
@@ -103,26 +105,6 @@
           "weight": 1,
           "type": "loot_table",
           "value": "a4:loots/pool/potion"
-        },
-        {
-          "weight": 1,
-          "type": "item",
-          "name": "chipped_anvil"
-        },
-        {
-          "weight": 1,
-          "type": "item",
-          "name": "copper_block",
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "type": "uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
         }
       ]
     },

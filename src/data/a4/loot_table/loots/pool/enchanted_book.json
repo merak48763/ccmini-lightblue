@@ -5,7 +5,7 @@
       "rolls": 1,
       "entries": [
         {
-          "weight": 1,
+          "weight": 3,
           "type": "item",
           "name": "enchanted_book",
           "functions": [
@@ -20,7 +20,7 @@
           ]
         },
         {
-          "weight": 1,
+          "weight": 3,
           "type": "item",
           "name": "enchanted_book",
           "functions": [
@@ -28,7 +28,6 @@
               "function": "set_components",
               "components": {
                 "stored_enchantments": {
-                  "a4:fire_bane": 1,
                   "fire_aspect": 1
                 }
               }
