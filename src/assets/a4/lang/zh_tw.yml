@@ -114,7 +114,7 @@ item.a4.mob.chaos_spear: 混沌木矛
 enchantment.a4.fire_bane: 燒灼
 enchantment.a4.fire_bane.desc.1: &attack_burning_mob 攻擊著火的生物時：
 enchantment.a4.fire_bane.desc.2: '%1$s 額外傷害'
-enchantment.a4.fire_bane.generic.1: +[2.5 × 等級]
+enchantment.a4.fire_bane.generic.1: +[2 × 等級]
 
 enchantment.a4.fire_breach: 融解
 enchantment.a4.fire_breach.desc.1: *attack_burning_mob

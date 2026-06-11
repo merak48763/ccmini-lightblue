@@ -154,7 +154,7 @@ enchantment.a4.fire_bane: Scorching
 # %1$s - damage bonus
 enchantment.a4.fire_bane.desc.1: &attack_burning_mob 'When attacking mobs on fire:'
 enchantment.a4.fire_bane.desc.2: '%1$s Damage dealt'
-enchantment.a4.fire_bane.generic.1: +[2.5 * lvl]
+enchantment.a4.fire_bane.generic.1: +[2 * lvl]
 
 enchantment.a4.fire_breach: Melting
 enchantment.a4.fire_breach.desc.1: *attack_burning_mob

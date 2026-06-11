@@ -9,7 +9,7 @@ data modify storage codex:archives root."a4:enchantment/fire_bane" set value { \
   context_type: "enchantment", \
   insertions: [ \
     { \
-      type: "lookup", values: ["+2.5", "+5", "+7.5", "+10", "+12.5"], \
+      type: "lookup", values: ["+2", "+4", "+6", "+8", "+10"], \
       generic: {translate: "enchantment.a4.fire_bane.generic.1"}, \
       base_style: {color: "#9999ff"} \
     } \
