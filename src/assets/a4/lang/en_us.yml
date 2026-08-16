@@ -86,10 +86,12 @@ item.a4.unbreakable_armor.desc.2: (Stacks up to %s)
 item.a4.unbreakable_armor.hr: ^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$
 
 # Item name: golden helmet
+# Reference: The "attack reach saves everything" joke in CTMC
 item.a4.extra_reach_armor.lore.1: You're now saved
 item.a4.extra_reach_armor.lore.2: If you haven't already been
 
 item.a4.fire_armor: Phosphor
+# The description uses built-in "When on Legs" text
 item.a4.fire_armor.desc.1: 'When on fire:'
 # Some attribute modifier text lines
 item.a4.fire_armor.hr: ^(.-.-.-.-.-.-.-.-.-.u.u.)$
@@ -147,8 +149,8 @@ item.a4.mob.chaos_spear: Chaotic Spear
 
 # About enchantment description:
 # These descriptions are displayed in the Book of the Universe Cat
-# https://github.com/merak48763/mc-codex
-# Use the same style/wording as the vanilla descriptions
+# https://github.com/merak48763/mc-catalog/tree/v1.4.4
+# Use the same style/wording as the vanilla descriptions (in the v1.4.4 tag)
 
 enchantment.a4.fire_bane: Scorching
 # %1$s - damage bonus
@@ -264,4 +266,5 @@ subtitles.item.a4.attack_protector.reset: Disc Charged
 # Note:
 # The music name has no official translation
 # Use the original name ("朽ちた礼拝堂"; Japanese) where possible
+# More info: https://youtu.be/7vXZlHYWjeU
 a4.music: nagumorizu - Dilapidated Chapel
