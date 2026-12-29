@@ -56,3 +56,5 @@ pipeline:
   - mecha
   - beet_script.generate_symbols
   - beet.contrib.minify_json
+
+output: dist

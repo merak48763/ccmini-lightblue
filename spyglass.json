@@ -9,6 +9,9 @@
       "./dependency/algol-fancywoolbox-data.zip",
       "./dependency/codex-mcdoc.zip",
       "./dependency/algol-mcdoc.zip"
+    ],
+    "exclude": [
+      "dist/**"
     ]
   }
 }
