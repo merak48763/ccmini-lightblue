@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "enchanted_item": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {"enchantments": "#a4:triggers_catbook_tutorial"}
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "enchanted_book": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {"enchantments": "#a4:triggers_catbook_tutorial"}
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["enchanted_book", "enchanted_item"]
+  ],
+  "rewards": {
+    "function": "a4:player/catbook_tutorial"
+  }
+}

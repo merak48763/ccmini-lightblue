@@ -249,6 +249,9 @@ text.a4.tutorial.lantern: Interact to turn the lanterns on or off
 text.a4.mimic_trap: Mimics here don't bite you
 
 # Message
+text.a4.tutorial.catbook: |-
+  Don't know what these fancy enchantments do?
+  Try "%s"!
 text.a4.tutorial.shadow_sniper: |-
   Shadow Sniper's arrow deal massive damage to targets in darkness.
   Protect yourself with light!

@@ -1,0 +1,19 @@
+values:
+  - a4:chaos
+  - a4:fire_bane
+  - a4:fire_breach
+  - a4:slowness_bane
+  - id: mini_light:coal_gem
+    required: false
+  - id: mini_light:emerald_gem
+    required: false
+  - id: mini_light:blaze_gem
+    required: false
+  - id: mini_light:amethyst_gem
+    required: false
+  - id: mini_light:redstone_gem
+    required: false
+  - id: mini_light:gunpowder_gem
+    required: false
+  - id: mini_light:soul_gem
+    required: false

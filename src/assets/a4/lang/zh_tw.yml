@@ -183,6 +183,9 @@ text.a4.tutorial.puzzle: |-
 text.a4.tutorial.lantern: 互動以開關燈籠
 text.a4.mimic_trap: 這裡的寶箱怪不會咬你
 
+text.a4.tutorial.catbook: |-
+  不知道這些酷炫的附魔有什麼效果嗎？
+  試試看 %s 吧！
 text.a4.tutorial.shadow_sniper: |-
   暗影狙擊手會對黑暗中的目標提升傷害。
   用光源保護自己吧！
